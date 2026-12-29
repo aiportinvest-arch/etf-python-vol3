@@ -1,0 +1,34 @@
+Columnas: rendimiento | caída máxima | CE(γ=8) | satélite medio
+| error de seguimiento | historias con CE8 sobre el núcleo
+Solo núcleo | 6.9% | -24.4% | 2.8% | 0.0% | 0.4% | 0/20
+
+[1] Tamaño de la apuesta por convicción
+convicción 0.30 | 7.2% | -42.6% | -4.3% | 30.0% | 7.9% | 0/20
+convicción 0.20 | 7.2% | -36.1% | -1.3% | 20.0% | 5.3% | 0/20
+convicción 0.10 | 7.1% | -29.8% | 1.1% | 10.0% | 2.7% | 0/20
+convicción 0.05 | 7.0% | -26.8% | 2.0% | 5.0% | 1.4% | 0/20
+
+[2] Escalón de evidencia
+evidencia 0.05 | 6.9% | -25.2% | 2.5% | 1.4% | 0.7% | 0/20
+evidencia 0.10 | 6.9% | -26.0% | 2.3% | 2.8% | 1.2% | 0/20
+evidencia 0.20 | 6.9% | -27.9% | 1.7% | 5.6% | 2.2% | 0/20
+
+[3] Periodo de observación de la convicción (meses)
+convicción 120 meses | 7.2% | -42.6% | -4.3% | 30.0% | 7.9% | 0/20
+convicción 60 meses | 7.0% | -41.1% | -4.1% | 30.0% | 7.7% | 0/20
+convicción 36 meses | 7.2% | -40.7% | -3.8% | 30.0% | 7.6% | 0/20
+
+[4] Referencia: 70/30 mensual (original) vs anual (como simulate)
+Solo núcleo | TE vs mensual 0.38% | TE vs anual 0.00%
+Evidencia | TE vs mensual 0.68% | TE vs anual 0.52%
+Convicción | TE vs mensual 7.89% | TE vs anual 7.83%
+
+[5] Sumar una ventaja real (+a al mes) al satélite de tema
+a=0.000 | evidencia | 6.9% | -25.2% | 2.5% | 1.4% | 0.7% | 0/20
+        || convicción | 7.2% | -42.6% | -4.3% | 30.0% | 7.9% | 0/20
+a=0.002 | evidencia | 6.9% | -25.2% | 2.5% | 1.7% | 0.7% | 0/20
+        || convicción | 7.3% | -41.4% | -3.5% | 30.0% | 7.5% | 0/20
+a=0.004 | evidencia | 6.9% | -25.2% | 2.5% | 2.1% | 0.7% | 0/20
+        || convicción | 8.1% | -38.6% | -1.9% | 30.0% | 6.8% | 0/20
+a=0.008 | evidencia | 7.1% | -25.2% | 2.6% | 3.2% | 0.8% | 0/20
+        || convicción | 9.6% | -32.3% | 1.3% | 30.0% | 5.7% | 4/20

@@ -1,0 +1,15 @@
+Setup: monthly mean 0.0095, monthly sd 0.042, crash prob 0.01, crash -0.15, fee 0.100%, months 1200
+Synthetic data: annual mean 9.2%, annual volatility 15.8%, months below -10%: 18
+Check: cumulative sums vs loop, difference (first window, last window) = 8.19e-12, 8.87e-12
+
+Term | Overlapping | Non-overlapping | Multiple 5% | Median | 95% | Below paid-in | Path low (start) | Longest below (start)
+10 yr | 1081 | 10 | 0.91 | 1.41 | 2.44 | 8.2% | 0.57(229) | 67 mo(227)
+20 yr | 961 | 5 | 1.22 | 1.88 | 3.79 | 0.1% | 0.57(229) | 67 mo(227)
+30 yr | 841 | 3 | 1.47 | 3.11 | 6.32 | 0.0% | 0.57(229) | 67 mo(227)
+
+20-yr window | Start month (no.) | Multiple | DCA IRR (annual) | Lump sum, same period (annual)
+Worst | 66 | 1.00 | -0.0% | 4.6%
+Median | 906 | 1.88 | 5.9% | 6.0%
+Best | 6 | 4.72 | 13.7% | 14.2%
+20-yr windows (81 of them, 12 months apart): lump sum return above DCA IRR in 44%
+Worst window, months below -10% in the last 5 years = 4, first 5 years = 2

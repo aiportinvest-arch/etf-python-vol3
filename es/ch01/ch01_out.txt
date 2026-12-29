@@ -1,0 +1,15 @@
+Datos: media mensual 0.0095, desv. mensual 0.042, prob. de caída 0.01, caída -0.15, comisión 0.100%, meses 1200
+Datos sintéticos: media anual 9.2%, volatilidad anual 15.8%, meses bajo -10%: 18
+Control: sumas acumuladas vs bucle, diferencia (primera ventana, última) = 8.19e-12, 8.87e-12
+
+Plazo | Solapadas | No solapadas | Múltiplo 5% | Mediana | 95% | Bajo lo aportado | Mínimo del camino (inicio) | Tramo más largo debajo (inicio)
+10 años | 1081 | 10 | 0.91 | 1.41 | 2.44 | 8.2% | 0.57(229) | 67 meses(227)
+20 años | 961 | 5 | 1.22 | 1.88 | 3.79 | 0.1% | 0.57(229) | 67 meses(227)
+30 años | 841 | 3 | 1.47 | 3.11 | 6.32 | 0.0% | 0.57(229) | 67 meses(227)
+
+Ventana de 20 años | Mes inicial (n.º) | Múltiplo | TIR aportes (anual) | Pago único, mismo tramo (anual)
+Peor | 66 | 1.00 | -0.0% | 4.6%
+Mediana | 906 | 1.88 | 5.9% | 6.0%
+Mejor | 6 | 4.72 | 13.7% | 14.2%
+Ventanas de 20 años (81 de ellas, cada 12 meses): pago único supera a la TIR de los aportes en 44%
+Peor ventana, meses bajo -10% en los últimos 5 años = 4, primeros 5 años = 2

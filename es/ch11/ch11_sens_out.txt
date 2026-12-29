@@ -1,0 +1,36 @@
+Verificación (semilla 8660, meses 6/60/168/240): original -0.01998, -0.00312, +0.00006, -0.00051
+  rápida -0.01998, -0.00312, +0.00006, -0.00051
+primera promoción: original 168 / rápida 168
+
+[1] Exceso mensual verdadero y meses hasta la promoción:
+200 estrategias sintéticas, semillas 8660-8859, hasta 240 meses
+exceso | promovidas a 24 | a 60 | a 120 | a 240
+| mes mediano de las promovidas
++0.000 | 4% | 4% | 4% | 5% | 14.5
++0.004 | 6% | 14% | 32% | 66% | 124
++0.010 | 32% | 84% | 100% | 100% | 34.0
++0.020 | 94% | 100% | 100% | 100% | 12.0
+
+[2] Ventana de la media móvil (meses), índice semilla 11, regla sma
+ventana | rend. - mantener | caída máxima | cambios/año | acierto al reducir
+6 | -0.2pp | -26.8% | 2.3 | 42%
+8 | +0.5pp | -22.8% | 1.7 | 44%
+10 | +0.8pp | -26.9% | 1.6 | 49%
+12 | +1.1pp | -26.1% | 1.1 | 58%
+20 | -0.0pp | -30.4% | 1.1 | 40%
+
+[3] Costo, índice semilla 11, rendimiento anual - mantener
+costo | sma10 | tsmom12 | voltarget | ensemble
+0.0% | +1.01pp | +0.00pp | -0.13pp | +0.35pp
+0.1% | +0.84pp | -0.11pp | -0.25pp | +0.23pp
+0.3% | +0.49pp | -0.35pp | -0.48pp | -0.03pp
+1.0% | -0.70pp | -1.18pp | -1.27pp | -0.93pp
+
+[4] Otras 20 historias del índice (semillas 11-30)
+mantener | rend. medio 8.2% | caída máxima media -55.1%
+regla | historias que superan a mantener | brecha media
+| caída máxima media | caída menor | acierto medio al reducir
+sma10 | 11/20 | +0.30pp | -23.8% | 20/20 | 44%
+tsmom12 | 8/20 | +0.09pp | -23.4% | 20/20 | 41%
+voltarget | 13/20 | +0.29pp | -39.2% | 20/20 | 43%
+ensemble | 10/20 | +0.31pp | -21.8% | 20/20 | 43%

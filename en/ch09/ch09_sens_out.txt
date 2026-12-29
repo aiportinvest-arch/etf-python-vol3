@@ -1,0 +1,44 @@
+[Sensitivity 1] momentum turnover | turnover cost (a year)
+| long-only minus market, after cost | retained | years to t=2
+  0.50 | 0.05% | +6.89% | 51.8% | 4.7 yr
+  0.80 | 0.08% | +6.86% | 51.6% | 4.8 yr
+  1.00 | 0.10% | +6.84% | 51.4% | 4.8 yr
+  1.50 | 0.15% | +6.79% | 51.1% | 4.9 yr
+  2.00 | 0.20% | +6.74% | 50.7% | 4.9 yr
+  3.00 | 0.30% | +6.64% | 49.9% | 5.1 yr
+
+[Sensitivity 2] trading cost | Value | Size | Profit. | Mom. | Low vol
+(share retained)
+  0.1% | 68% | 91% | 32% | 51% | -146%
+  0.3% | 66% | 89% | 30% | 49% | -158%
+  0.5% | 65% | 88% | 29% | 47% | -169%
+  1.0% | 60% | 85% | 26% | 41% | -197%
+
+[Sensitivity 3] fee | Value | Size | Profit. | Mom. | Low vol
+(long-only minus market, after cost, a year)
+  0.15% | +2.17% | +2.82% | +1.61% | +6.79% | -1.29%
+  0.30% | +2.02% | +2.67% | +1.46% | +6.64% | -1.44%
+  0.50% | +1.82% | +2.47% | +1.26% | +6.44% | -1.64%
+
+[Sensitivity 4] Newey-West lag (Value, long-only minus market,
+after cost) | lag | t
+  0 | 2.06
+  3 | 1.86
+  6 | 1.79
+  12 | 1.67
+  24 | 1.53
+
+[Sensitivity 5] autocorrelation phi (Value long-short) | phi
+| t (simple) | t (Newey-West, 12) | simple / Newey-West
+  0.0 | 2.37 | 2.26 | 1.05
+  0.1 | 2.32 | 2.02 | 1.15
+  0.3 | 2.20 | 1.58 | 1.39
+  0.5 | 2.04 | 1.19 | 1.72
+
+[Sensitivity 6] seed | Value | Size | Profit. | Mom. | Low vol
+(share retained) | factors with t>2 in the last 10 years
+  9 | 68% | 91% | 32% | 51% | -146% | 1
+  10 | 78% | -222% | 33% | 49% | -5% | 1
+  11 | 81% | LS<0 | 32% | 55% | -29% | 1
+  12 | 94% | 117% | 25% | 51% | -22% | 1
+  13 | 69% | 108% | 24% | 52% | -324% | 1

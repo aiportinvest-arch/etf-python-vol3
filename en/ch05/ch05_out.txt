@@ -1,0 +1,28 @@
+Synthetic KRW returns, 540 months (seed 5): mean 0.63%/month, vol 16.1%/year
+KRW 500,000 a month, 20-year total KRW 120,000,000, 301 start months
+
+[Table 1] 20-year after-tax multiple (value/paid in), 301 starts
+Container       Median  vs B  Low10%  Top10%  Beats B
+Pre-tax           2.33  +0.23   1.66    3.26     100%
+A US-listed       2.05  -0.06   1.53    2.74       0%
+B Korea-listed    2.11  +0.00   1.55    2.86     base
+C ISA             2.14  +0.03   1.55    2.93      91%
+D Pension         2.40  +0.29   1.71    3.33     100%
+
+[Table 2] One change at a time (B Korea-listed, median)
+  Fee 0.05%                       2.12  +0.01
+  Fee 0.20%                       2.08  -0.02
+  Fee 0.30%                       2.06  -0.05
+  Fee 0.50%                       2.01  -0.09
+  Sell all at once (aggregate tax) 1.91  -0.20
+  Premium added (mean abs 0.38%)   2.10  -0.01
+  Buy and sell at +0.5% premium    2.11  -0.00
+
+[Table 3] D with a 16.5% pension credit: 2.46 (base 2.40)
+
+[Table 4] First window (1981-05): end taxes and refunds, KRW million
+  Pre-tax value 199.02
+  A tax on sale 7.97  -> after tax 184.30
+  B tax on sale 5.96  -> after tax 186.13
+  C ISA 9.9% + overflow tax 7.03  -> after tax 185.23  (in ISA 173.03, overflow 19.23)
+  D pension tax 5.5% + overflow tax 11.18, refunds 15.84  -> after tax 204.69

@@ -1,0 +1,44 @@
+Ajustes: banda 5 pp, costo 0.10%/rotación 1,
+comisión 0.1%/año, 720 meses, semilla 7
+  Acciones EE. UU.: media 9.9%/año (arit.), volatilidad 14.7%/año
+  Acciones Corea: media 9.9%/año (arit.), volatilidad 19.9%/año
+  Bonos: media 5.1%/año (arit.), volatilidad 5.5%/año
+  Efectivo: media 3.4%/año (arit.), volatilidad 0.2%/año
+
+[Tabla 1] Objetivo 60% acciones (cuenta en USD) | rend. | vol |
+caída máx. | más tiempo bajo el agua | rotación/año |
+reequilibrios | peso final en acciones | CE(g=3)
+  Nunca | 8.31% | 12.7% | -39.3% | 119 meses | 0.0% | 0 | 93.9% | 6.57%
+  Mensual | 7.73% | 9.2% | -23.6% | 94 meses | 20.4% | 720 | 60.0% | 6.83%
+  Trimestral | 7.75% | 9.2% | -23.7% | 94 meses | 11.8% | 240 | 60.0% | 6.85%
+  Anual | 7.72% | 9.2% | -24.0% | 94 meses | 5.5% | 60 | 60.0% | 6.81%
+  Banda | 7.80% | 9.2% | -23.3% | 104 meses | 5.5% | 30 | 62.3% | 6.89%
+
+[Tabla 2] Por peso en acciones, nunca vs anual | rend. | vol |
+caída máx. | peso final en acciones | CE(g=2,3,5,8)
+  Acciones 100% Nunca | 9.12% | 14.7% | -47.6% | 100.0% | 7.95%, 6.79%, 4.46%, 1.01%
+  Acciones 100% Anual | 9.12% | 14.7% | -47.6% | 100.0% | 7.95%, 6.79%, 4.46%, 1.01%
+  Acciones 80% Nunca | 8.76% | 13.8% | -44.3% | 97.6% | 7.73%, 6.70%, 4.66%, 1.59%
+  Acciones 80% Anual | 8.46% | 11.9% | -36.6% | 80.0% | 7.70%, 6.94%, 5.43%, 3.17%
+  Acciones 60% Nunca | 8.31% | 12.7% | -39.3% | 93.9% | 7.44%, 6.57%, 4.84%, 2.23%
+  Acciones 60% Anual | 7.72% | 9.2% | -24.0% | 60.0% | 7.26%, 6.81%, 5.90%, 4.54%
+  Acciones 40% Nunca | 7.71% | 11.2% | -35.5% | 87.2% | 7.04%, 6.36%, 5.00%, 2.95%
+  Acciones 40% Anual | 6.89% | 6.9% | -13.8% | 40.0% | 6.64%, 6.38%, 5.87%, 5.11%
+
+[Tabla 3] ¿Se activa la banda? | objetivo | regla |
+reequilibrios | rotación/año | pesos finales (US,KR,bonos,efec.)
+  USD acciones 100% | Banda | 0 | 0.0% | 100.0%, 0.0%, 0.0%, 0.0%
+  KRW (US70:KR30) acciones 100% | Banda | 0 | 0.0% | 80.1%, 19.9%, 0.0%, 0.0%
+  KRW (US70:KR30) acciones 100% | Banda c/u | 27 | 5.0% | 67.5%, 32.5%, 0.0%, 0.0%
+  KRW (US70:KR30) acciones 60% | Banda | 28 | 5.7% | 43.8%, 20.8%, 35.4%, 0.0%
+  KRW (US70:KR30) acciones 60% | Banda c/u | 36 | 6.7% | 43.8%, 20.8%, 35.4%, 0.0%
+
+[Tabla 4] De una vez vs escalonada (ventanas de 10 años, USD)
+| acciones | escalonado | ventanas | gana de una vez |
+brecha mediana | peor arrepentimiento (mes de inicio) | mejor
+  100% | 6 meses | 601 | 62.7% | +1.7% | -14.2%(424) | +20.6%
+  100% | 12 meses | 601 | 67.4% | +3.9% | -19.9%(298) | +31.6%
+  100% | 24 meses | 601 | 71.9% | +7.9% | -25.6%(564) | +50.8%
+  60% | 6 meses | 601 | 64.7% | +1.2% | -8.1%(424) | +13.6%
+  60% | 12 meses | 601 | 69.7% | +3.0% | -10.9%(298) | +20.8%
+  60% | 24 meses | 601 | 75.4% | +5.7% | -14.8%(298) | +32.8%

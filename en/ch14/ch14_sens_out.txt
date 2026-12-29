@@ -1,0 +1,32 @@
+Sens. 1. Four bounds by wealth multiple W (the KRW 100M stake is 1/W of wealth), heads +30M
+W | -10M | -15M | -20M | -25M
+1 | 6.33 | 3.30 | 1.67 | 0.66
+1.5 | 9.38 | 4.91 | 2.50 | 1.00
+2 | 12.43 | 6.52 | 3.32 | 1.33
+3 | 18.53 | 9.73 | 4.97 | 2.00
+5 | 30.73 | 16.15 | 8.26 | 3.33
+10 | 61.20 | 32.19 | 16.48 | 6.66
+
+Sens. 2. Four bounds by the size of the heads gain (W=1)
+heads | -10M | -15M | -20M | -25M
++20M | 4.91 | 1.67 | never taken (all γ>0) | never taken (all γ>0)
++25M | 5.79 | 2.66 | 1.00 | never taken (all γ>0)
++30M | 6.33 | 3.30 | 1.67 | 0.66
++40M | 6.90 | 4.05 | 2.49 | 1.50
++50M | 7.18 | 4.46 | 2.96 | 2.00
+
+Sens. 3. Eight variants of the range rule: matches with the three captures (-10, -35, -50%)
+drawdown | neighbor | bound | -10% | -20% | -35% | -50% | matches
+deeper | one step down | <= | Model 1 | Models 1–2 | Models 2–3 | Models 3–4 | 3/3
+deeper | one step down | < | Model 1 | Models 1–2 | Models 2–3 | Models 3–4 | 3/3
+deeper | top only | <= | Model 1 | Model 2 | Model 3 | Model 4 | 1/3
+deeper | top only | < | Model 1 | Model 2 | Model 3 | Model 4 | 1/3
+won only | one step down | <= | Model 1 | Models 3–4 | Models 4–5 | Models 4–5 | 1/3
+won only | top only | <= | Model 1 | Model 4 | Model 5 | Model 5 | 1/3
+dollar only | one step down | <= | Model 1 | Models 1–2 | Models 2–3 | Models 3–4 | 3/3
+dollar only | top only | <= | Model 1 | Model 2 | Model 3 | Model 4 | 1/3
+
+Sens. 4. How the CE top two move with the synthetic data (seeds 1-20)
+γ 0.66: same top two as screen 18/20 | counts: (5,4) x18, (3,4) x1, (4,3) x1
+γ 2.35: same top two as screen 14/20 | counts: (5,4) x14, (3,2) x2, (4,3) x2, (4,5) x2
+γ 8: same top two as screen 8/20 | counts: (3,2) x8, (1,2) x3, (3,4) x3, (2,1) x2, (4,3) x2, (2,3) x2

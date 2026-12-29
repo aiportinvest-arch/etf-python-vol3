@@ -1,0 +1,34 @@
+[A] Withdrawal rate and start year (after 30 years, no inflation adjustment)
+    upper line = chance of running out, lower line = bottom 10% left (KRW 100M)
+                        3%      4%      5%      6%      8%
+  start  5y M2     0.0%    0.0%    0.3%    8.7%   64.7%
+                      3.00    2.09    1.11    0.08    0.00
+  start  5y M5     0.0%    1.8%    8.7%   16.8%   40.8%
+                      2.46    1.42    0.24    0.00    0.00
+  start 10y M2     0.0%    0.0%    0.0%    1.5%   35.3%
+                      4.42    3.35    2.25    1.19    0.00
+  start 10y M5     0.2%    0.5%    3.0%    8.7%   28.2%
+                      3.99    2.91    1.52    0.31    0.00
+  start 20y M2     0.0%    0.0%    0.0%    0.0%    0.0%
+                      7.24    6.39    5.55    4.71    3.08
+  start 20y M5     0.0%    0.0%    0.0%    0.0%    1.2%
+                      6.77    5.95    5.18    4.31    2.35
+
+[B] Withdrawal raised 2.5% a year (start after 10 years)
+    horizon, raise, model, rate  run out  bottom 10%  median (KRW 100M)
+  30y raise 0.0% M2 4%      0.0%      3.35      5.72
+  30y raise 0.0% M2 5%      0.0%      2.25      4.42
+  30y raise 0.0% M5 4%      0.5%      2.91     11.51
+  30y raise 0.0% M5 5%      3.0%      1.52      9.15
+  30y raise 2.5% M2 4%      0.0%      2.29      4.58
+  30y raise 2.5% M2 5%      2.0%      0.99      3.00
+  30y raise 2.5% M5 4%      3.0%      1.60      9.57
+  30y raise 2.5% M5 5%      9.8%      0.03      6.88
+  40y raise 0.0% M2 4%      0.2%      3.68      8.40
+  40y raise 0.0% M2 5%      1.7%      1.49      5.46
+  40y raise 0.0% M5 4%      3.3%      2.36     23.38
+  40y raise 0.0% M5 5%      9.3%      0.13     17.58
+  40y raise 2.5% M2 4%      6.2%      0.61      4.78
+  40y raise 2.5% M2 5%     37.7%      0.00      1.08
+  40y raise 2.5% M5 4%     14.3%      0.00     16.81
+  40y raise 2.5% M5 5%     26.3%      0.00      9.55

@@ -1,0 +1,37 @@
+Settings: band 5%p, trade cost 0.10%/turnover 1, fee 0.1%/yr, 720 months, seed 7
+  US stocks: mean 9.9%/yr (arith.), volatility 14.7%/yr
+  Korea stocks: mean 9.9%/yr (arith.), volatility 19.9%/yr
+  Bonds: mean 5.1%/yr (arith.), volatility 5.5%/yr
+  Cash: mean 3.4%/yr (arith.), volatility 0.2%/yr
+
+[Table 1] 60% stock target (US account) | return | vol | max DD | longest under water | turnover/yr | rebalances | final stock weight | CE(g=3)
+  Never | 8.31% | 12.7% | -39.3% | 119 mo | 0.0% | 0 | 93.9% | 6.57%
+  Monthly | 7.73% | 9.2% | -23.6% | 94 mo | 20.4% | 720 | 60.0% | 6.83%
+  Quarterly | 7.75% | 9.2% | -23.7% | 94 mo | 11.8% | 240 | 60.0% | 6.85%
+  Annual | 7.72% | 9.2% | -24.0% | 94 mo | 5.5% | 60 | 60.0% | 6.81%
+  Band | 7.80% | 9.2% | -23.3% | 104 mo | 5.5% | 30 | 62.3% | 6.89%
+
+[Table 2] By stock weight, never vs annual | return | vol | max DD | final stock weight | CE(g=2,3,5,8)
+  Stocks 100% Never | 9.12% | 14.7% | -47.6% | 100.0% | 7.95%, 6.79%, 4.46%, 1.01%
+  Stocks 100% Annual | 9.12% | 14.7% | -47.6% | 100.0% | 7.95%, 6.79%, 4.46%, 1.01%
+  Stocks 80% Never | 8.76% | 13.8% | -44.3% | 97.6% | 7.73%, 6.70%, 4.66%, 1.59%
+  Stocks 80% Annual | 8.46% | 11.9% | -36.6% | 80.0% | 7.70%, 6.94%, 5.43%, 3.17%
+  Stocks 60% Never | 8.31% | 12.7% | -39.3% | 93.9% | 7.44%, 6.57%, 4.84%, 2.23%
+  Stocks 60% Annual | 7.72% | 9.2% | -24.0% | 60.0% | 7.26%, 6.81%, 5.90%, 4.54%
+  Stocks 40% Never | 7.71% | 11.2% | -35.5% | 87.2% | 7.04%, 6.36%, 5.00%, 2.95%
+  Stocks 40% Annual | 6.89% | 6.9% | -13.8% | 40.0% | 6.64%, 6.38%, 5.87%, 5.11%
+
+[Table 3] Does the band trigger? | target | rule | rebalances | turnover/yr | final weights (US,KR,bond,cash)
+  USD stocks 100% | Band | 0 | 0.0% | 100.0%, 0.0%, 0.0%, 0.0%
+  KRW (US70:KR30) stocks 100% | Band | 0 | 0.0% | 80.1%, 19.9%, 0.0%, 0.0%
+  KRW (US70:KR30) stocks 100% | Band each | 27 | 5.0% | 67.5%, 32.5%, 0.0%, 0.0%
+  KRW (US70:KR30) stocks 60% | Band | 28 | 5.7% | 43.8%, 20.8%, 35.4%, 0.0%
+  KRW (US70:KR30) stocks 60% | Band each | 36 | 6.7% | 43.8%, 20.8%, 35.4%, 0.0%
+
+[Table 4] Lump vs staged (10-year windows, US account) | stocks | staging | windows | lump wins | median gap | worst regret (start month no.) | best gain
+  100% | 6 mo | 601 | 62.7% | +1.7% | -14.2%(424) | +20.6%
+  100% | 12 mo | 601 | 67.4% | +3.9% | -19.9%(298) | +31.6%
+  100% | 24 mo | 601 | 71.9% | +7.9% | -25.6%(564) | +50.8%
+  60% | 6 mo | 601 | 64.7% | +1.2% | -8.1%(424) | +13.6%
+  60% | 12 mo | 601 | 69.7% | +3.0% | -10.9%(298) | +20.8%
+  60% | 24 mo | 601 | 75.4% | +5.7% | -14.8%(298) | +32.8%

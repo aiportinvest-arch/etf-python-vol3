@@ -1,0 +1,69 @@
+Ajustes: cara +KRW 30M, apuesta KRW 100M, patrimonio = apuesta x 1, 50/50, utilidad CRRA
+
+Tabla 1. Gamma de indiferencia (aceptar la apuesta = no jugar)
+cruz -10M: γ* = 6.3265 (redondeada 6.33, truncada 6.32)
+cruz -15M: γ* = 3.2982 (redondeada 3.30, truncada 3.29)
+cruz -20M: γ* = 1.6685 (redondeada 1.67, truncada 1.66)
+cruz -25M: γ* = 0.6648 (redondeada 0.66, truncada 0.66)
+
+Tabla 2. Intervalo de gamma por opción: nuestro y en pantalla
+Ninguna | nuestro: γ > 6.33       | pantalla: γ > 6.33
+   -10M | nuestro: γ 3.30 ~ 6.33  | pantalla: γ 3.30 ~ 6.33
+   -15M | nuestro: γ 1.67 ~ 3.30  | pantalla: γ 1.67 ~ 3.30
+   -20M | nuestro: γ 0.66 ~ 1.67  | pantalla: γ 0.66 ~ 1.67
+   -25M | nuestro: γ ≤ 0.66       | pantalla: γ ≤ 0.66
+
+Tabla 3. Gamma representativa por opción (intermedias: media geométrica de los límites) y la rejilla del cap. 12
+Ninguna | gamma 8.000 (valor en pantalla (sin límite superior)) | punto más cercano 8 | brecha +0.000
+   -10M | gamma 4.568 (raíz(inferior x superior)) | punto más cercano 4.57 | brecha -0.002
+   -15M | gamma 2.346 (raíz(inferior x superior)) | punto más cercano 2.35 | brecha -0.004
+   -20M | gamma 1.053 (raíz(inferior x superior)) | punto más cercano 1.05 | brecha +0.003
+   -25M | gamma 0.660 (valor en pantalla (sin límite inferior)) | punto más cercano 0.66 | brecha +0.000
+
+Tabla 4. CE de las cinco apuestas (millones de KRW) con cada gamma representativa: + hasta la opción propia, - después
+opción \ apuesta | -10M | -15M | -20M | -25M
+Ninguna (γ 8.00) | -1.67 | -6.82 | -12.09 | -17.44
+   -10M (γ 4.57) | +2.23 | -2.36 | -7.18 | -12.21
+   -15M (γ 2.35) | +5.76 | +2.02 | -1.92 | -6.05
+   -20M (γ 1.05) | +8.07 | +4.99 | +1.82 | -1.46
+   -25M (γ 0.66) | +8.79 | +5.93 | +3.01 | +0.02
+
+Tabla 5. Caída -> rango: nuestra regla y la pantalla
+Caída máxima usada (la más profunda): modelo 1 -14.1%, modelo 2 -17.5%, modelo 3 -25.4%, modelo 4 -35.8%, modelo 5 -51.0%
+Caída -10% (100M -> 90M) | nuestro: Modelo 1 | pantalla: Modelo 1 | igual
+    Caída -> hasta el modelo 1: largo plazo EE. UU. (1934-), caída máxima -17.5%, más profunda que su -10%; fuera desde el 2
+Caída -20% (100M -> 80M) | nuestro: Modelos 1–2 | pantalla: - | sin captura (no verificado)
+    Caída -> hasta el modelo 2: largo plazo EE. UU. (1934-), caída máxima -25.4%, más profunda que su -20%; fuera desde el 3
+Caída -35% (100M -> 65M) | nuestro: Modelos 2–3 | pantalla: Modelos 2–3 | igual
+    Caída -> hasta el modelo 3: largo plazo EE. UU. (1934-), caída máxima -35.8%, más profunda que su -35%; fuera desde el 4
+Caída -50% (100M -> 50M) | nuestro: Modelos 3–4 | pantalla: Modelos 3–4 | igual
+    Caída -> hasta el modelo 4: largo plazo EE. UU. (1934-), caída máxima -51.0%, más profunda que su -50%; fuera desde el 5
+
+Tabla 6. Dónde cambia el rango al ahondar la caída 1pp a la vez
+desde la caída -5%: Modelo 1
+desde la caída -18%: Modelos 1–2
+desde la caída -26%: Modelos 2–3
+desde la caída -36%: Modelos 3–4
+desde la caída -51%: Modelos 4–5
+
+Tabla 7. Línea de referencia: dos mayores equivalentes ciertos con los datos sintéticos en wones del cap. 13 (nuestra corrida)
+γ 0.5   | 1.º modelo 5 (7.84%) 2.º modelo 4 (7.00%) brecha 0.84pp
+γ 0.66  | 1.º modelo 5 (7.68%) 2.º modelo 4 (6.92%) brecha 0.76pp | pantalla: 1.º modelo 5, 2.º modelo 4
+γ 1.05  | 1.º modelo 5 (7.31%) 2.º modelo 4 (6.75%) brecha 0.56pp
+γ 2.35  | 1.º modelo 4 (6.15%) 2.º modelo 5 (6.06%) brecha 0.10pp | pantalla: 1.º modelo 5, 2.º modelo 4
+γ 4.57  | 1.º modelo 3 (5.39%) 2.º modelo 2 (5.16%) brecha 0.23pp
+γ 8     | 1.º modelo 2 (4.73%) 2.º modelo 3 (4.56%) brecha 0.16pp | pantalla: 1.º modelo 3, 2.º modelo 2
+γ 10    | 1.º modelo 2 (4.48%) 2.º modelo 1 (4.38%) brecha 0.09pp
+
+Tabla 8. Pérdida solo de acciones estimada con los mínimos del gráfico P5 y los periodos de crisis de la pantalla
+2020 COVID | estimación: M1 -3.3% M2 -5.8% M3 -8.3% M4 -11.6% M5 -16.6%
+             | pantalla: M1 -2.4% M2 -5.2% M3 -7.9% M4 -11.8% M5 -17.5%
+2022 tasas | estimación: M1 -2.5% M2 -4.6% M3 -6.7% M4 -9.3% M5 -13.4%
+             | pantalla: M1 -7.7% M2 -10.0% M3 -12.4% M4 -13.9% M5 -16.5%
+
+Tabla 9. Choques entre P6 (-20% en un año) y la caída elegida (hipótesis nuestra, no es regla del sitio)
+Caída \ P6 | Vender todo | Vender parte | Mantener | Comprar más
+-10% | - | - | - | -
+-20% | choque | - | - | -
+-35% | choque | choque | - | -
+-50% | choque | choque | - | -

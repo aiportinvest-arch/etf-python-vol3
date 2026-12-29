@@ -1,0 +1,39 @@
+[Sensitivity 1] Carry of the first segment (1998-2007)
+Change              (UH = unhedged, H = hedged)
+                    StkRetUH    H  MaxDD UH      H CE5 UH      H | BondCE5 UH  H
+First carry 0.0%     12.4%  12.5%  -17.3%  -27.0%   9.7%   7.3% |  -0.6%   1.8%
+First carry 2.7%     12.4%  13.6%  -17.3%  -27.0%   9.7%   8.4% |  -0.6%   2.8%
+First carry 5.0%     12.4%  14.5%  -17.3%  -27.0%   9.7%   9.2% |  -0.6%   3.6%
+
+[Sensitivity 2] Hedge friction (annual)
+Change              (UH = unhedged, H = hedged)
+                    StkRetUH    H  MaxDD UH      H CE5 UH      H | BondCE5 UH  H
+Friction 0.20%       12.4%  13.6%  -17.3%  -27.0%   9.7%   8.4% |  -0.6%   2.8%
+Friction 0.50%       12.4%  13.2%  -17.3%  -27.2%   9.7%   8.0% |  -0.6%   2.5%
+Friction 1.10%       12.4%  12.6%  -17.3%  -27.6%   9.7%   7.4% |  -0.6%   1.9%
+
+[Sensitivity 3] How closely FX moves with stocks
+Setting                    Corr   Vol UH      H   CE5 UH      H
+beta 0.0   crisis add 0%    -0.03    17.0%  15.4%     6.1%   8.4%
+beta 0.0   crisis add 3%    -0.24    15.6%  15.4%     7.2%   8.4%
+beta 0.175 crisis add 3%    -0.51    13.3%  15.4%     8.6%   8.4%
+beta 0.35  crisis add 3%    -0.68    11.3%  15.4%     9.7%   8.4%
+beta 0.5   crisis add 3%    -0.78     9.7%  15.4%    10.4%   8.4%
+
+[Sensitivity 4] Hedge ratio (0 = unhedged, 1 = fully hedged)
+Ratio   Stock vol  Max DD    CE5  |   Bond vol  Max DD    CE5
+0.00       11.3%    -17.3%   9.7%  |     13.1%    -38.6%  -0.6%
+0.25       11.5%    -16.8%   9.9%  |     11.0%    -30.1%   0.8%
+0.50       12.4%    -19.2%   9.8%  |      9.1%    -21.1%   1.8%
+0.75       13.7%    -23.2%   9.3%  |      7.8%    -15.1%   2.5%
+1.00       15.4%    -27.0%   8.4%  |      7.2%    -14.6%   2.8%
+
+[Sensitivity 5] Random seed
+Change              (UH = unhedged, H = hedged)
+                    StkRetUH    H  MaxDD UH      H CE5 UH      H | BondCE5 UH  H
+Seed 1               14.6%  15.7%  -22.5%  -24.5%  11.6%  10.8% |  -1.7%   1.7%
+Seed 2                6.3%   7.4%  -34.0%  -54.6%   3.7%   2.1% |   0.3%   3.5%
+Seed 3                4.0%   5.1%  -31.6%  -46.7%   1.4%   0.4% |  -1.2%   2.3%
+Seed 4               11.4%  12.5%  -15.8%  -35.7%   8.5%   7.6% |   2.9%   6.1%
+Seed 5                7.5%   8.5%  -21.4%  -30.6%   4.6%   3.2% |  -0.2%   2.9%
+Seed 6               12.4%  13.6%  -17.3%  -27.0%   9.7%   8.4% |  -0.6%   2.8%

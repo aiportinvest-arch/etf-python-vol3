@@ -1,0 +1,41 @@
+Parámetros: peso de convicción 0.30, escalón de evidencia 0.05,
+costo 0.1%, 120 meses de historia + 438 de prueba, 20 historias
+Datos sintéticos (semilla 10, periodo de prueba), rendimiento anual:
+core_eq 7.8%, core_bd 5.2%, covered_call 2.0%, lever3x 7.8%, theme 6.0%, momentum 2.3%
+
+semilla | núcleo: rend., caída, CE8 | convicción: rend., caída, CE8
+        | evidencia: rend., caída, CE8, satélite medio
+10 | 7.4% -21.2% 3.5% | 8.0% -29.6% -1.3% | 7.5% -21.2% 3.3% 1.0%
+11 | 6.8% -39.1% 2.2% | 6.1% -66.2% -7.8% | 6.7% -41.2% 1.8% 1.3%
+12 | 8.1% -29.0% 4.0% | 9.0% -55.8% -4.0% | 8.3% -29.4% 3.8% 1.8%
+13 | 6.6% -14.7% 3.4% | 6.4% -31.1% -1.4% | 6.5% -15.6% 3.1% 1.5%
+14 | 9.4% -27.0% 5.2% | 13.2% -42.6% -3.3% | 9.6% -27.0% 4.8% 2.8%
+15 | 6.2% -21.6% 2.0% | 7.1% -30.4% -4.7% | 6.2% -22.1% 1.8% 1.1%
+16 | 4.6% -26.6% -0.3% | 3.9% -43.9% -7.1% | 4.6% -28.0% -0.5% 0.8%
+17 | 7.2% -28.9% 3.1% | 8.7% -44.1% -5.1% | 7.3% -29.7% 2.9% 1.6%
+18 | 7.5% -14.2% 3.7% | 7.4% -37.7% -2.7% | 7.5% -15.2% 3.5% 1.4%
+19 | 5.9% -22.8% 2.0% | 5.6% -41.1% -4.4% | 5.9% -22.8% 1.9% 1.2%
+20 | 7.5% -22.3% 3.5% | 7.0% -43.8% -3.7% | 7.6% -23.0% 3.2% 2.2%
+21 | 7.9% -22.0% 4.0% | 9.9% -34.9% -1.8% | 7.8% -22.0% 3.7% 1.1%
+22 | 2.3% -39.2% -1.4% | 0.7% -54.5% -6.3% | 2.3% -39.2% -1.4% 0.2%
+23 | 8.0% -21.4% 3.7% | 9.1% -51.2% -4.6% | 8.2% -24.1% 3.4% 1.8%
+24 | 6.6% -22.2% 2.2% | 6.3% -49.2% -6.2% | 6.6% -24.6% 1.9% 1.0%
+25 | 6.3% -20.0% 2.7% | 5.9% -34.6% -3.7% | 6.3% -19.9% 2.5% 1.1%
+26 | 6.3% -28.6% 2.2% | 5.5% -40.3% -2.7% | 6.2% -28.7% 1.9% 1.8%
+27 | 7.3% -33.2% 3.2% | 6.7% -49.8% -4.7% | 7.3% -33.2% 3.0% 1.1%
+28 | 6.6% -19.4% 2.1% | 6.8% -38.3% -5.8% | 6.5% -20.3% 1.8% 1.4%
+29 | 9.0% -15.4% 4.8% | 10.5% -33.5% -4.5% | 9.0% -16.4% 4.5% 1.6%
+
+regla | rend. | caída máxima | CE(γ=2) | CE(γ=5) | CE(γ=8)
+| satélite medio | error de seguimiento   (promedio de 20 historias)
+Solo núcleo | 6.9% | -24.4% | 6.3% | 4.5% | 2.8% | 0.0% | 0.4%
+Convicción | 7.2% | -42.6% | 5.6% | 0.7% | -4.3% | 30.0% | 7.9%
+Evidencia | 6.9% | -25.2% | 6.3% | 4.4% | 2.5% | 1.4% | 0.7%
+
+Convicción: de 20 historias, rendimiento sobre el núcleo en 9,
+  CE(γ=8) sobre el núcleo en 0
+Evidencia: de 20 historias, rendimiento sobre el núcleo en 11,
+  CE(γ=8) sobre el núcleo en 0
+Veces que la convicción escogió cada ganador (740 decisiones): covered_call 25, lever3x 357, theme 192, momentum 166
+Evidencia, peso medio por satélite: covered_call 0.00%, lever3x 0.78%, theme 0.37%, momentum 0.25% 
+  mayor total en un año 10.0%

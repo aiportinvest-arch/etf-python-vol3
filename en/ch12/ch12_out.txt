@@ -1,0 +1,50 @@
+Settings: 300 months, 500 bootstrap draws, block 12, seed 20260923
+  US_EQ: 7.7% a year, max drawdown -25.9%
+  KR_EQ: 2.7% a year, max drawdown -38.8%
+  KR_BOND: 3.9% a year, max drawdown -7.8%
+  CASH: 2.7% a year, max drawdown 0.0%
+
+model | return | max drawdown | under water | worst 12 mo
+| 12-mo bottom 10% | turnover/yr | trend: return, drawdown, months in cash
+M1 Conservative | 4.3% | -4.3% | 24 mo | -4.2% | 0.2% | 0.04 | 3.8% -5.5% 145 mo
+M2 Moderately conservative | 4.8% | -7.7% | 28 mo | -7.2% | -0.7% | 0.06 | 3.9% -6.7% 145 mo
+M3 Balanced | 5.3% | -11.1% | 28 mo | -10.5% | -2.2% | 0.06 | 4.0% -7.9% 145 mo
+M4 Growth | 5.8% | -14.8% | 37 mo | -14.1% | -4.0% | 0.06 | 4.1% -10.4% 145 mo
+M5 All-equity | 6.2% | -24.2% | 44 mo | -19.7% | -8.2% | 0.04 | 4.0% -23.5% 145 mo
+
+γ | set | 1st | 2nd | CE gap (a year) | 95% interval | separable?
+0.5 | plain | M5 All-equity | M4 Growth | +0.71pp | -0.76 ~ +2.30pp | no
+0.5 | trend | M5 All-equity | M4 Growth | +0.00pp | -1.24 ~ +1.33pp | no
+1 | plain | M5 All-equity | M4 Growth | +0.50pp | -0.96 ~ +2.07pp | no
+1 | trend | M4 Growth | M3 Balanced | +0.04pp | -0.80 ~ +0.94pp | no
+2 | plain | M5 All-equity | M4 Growth | +0.06pp | -1.37 ~ +1.63pp | no
+2 | trend | M3 Balanced | M4 Growth | +0.06pp | -0.82 ~ +0.88pp | no
+2.35 | plain | M4 Growth | M5 All-equity | +0.09pp | -1.51 ~ +1.52pp | no
+2.35 | trend | M3 Balanced | M2 Moderately conservative | +0.06pp | -0.50 ~ +0.67pp | no
+3 | plain | M4 Growth | M3 Balanced | +0.13pp | -0.83 ~ +1.22pp | no
+3 | trend | M3 Balanced | M2 Moderately conservative | +0.03pp | -0.53 ~ +0.64pp | no
+5 | plain | M3 Balanced | M2 Moderately conservative | +0.14pp | -0.54 ~ +0.85pp | no
+5 | trend | M2 Moderately conservative | M1 Conservative | +0.04pp | -0.52 ~ +0.65pp | no
+8 | plain | M2 Moderately conservative | M3 Balanced | +0.12pp | -0.62 ~ +0.79pp | no
+8 | trend | M1 Conservative | M2 Moderately conservative | +0.04pp | -0.56 ~ +0.60pp | no
+10 | plain | M2 Moderately conservative | M1 Conservative | +0.08pp | -0.60 ~ +0.81pp | no
+10 | trend | M1 Conservative | M2 Moderately conservative | +0.09pp | -0.50 ~ +0.64pp | no
+separable verdicts: 0/16
+
+10-yr range (1,000 stationary paths) | annualized 10/50/90%
+| end value, 1% added monthly, as multiple of start
+M1 | 3.2% / 4.3% / 5.2% | 2.79 / 3.01 / 3.24
+M2 | 3.3% / 4.8% / 6.2% | 2.79 / 3.12 / 3.49
+M3 | 3.1% / 5.3% / 7.2% | 2.75 / 3.23 / 3.79
+M4 | 2.6% / 5.7% / 8.7% | 2.65 / 3.36 / 4.27
+M5 | 1.5% / 6.2% / 11.1% | 2.44 / 3.50 / 5.04
+middle (50%) multiple, no additions | 5 | 10 | 20 | 30 | 40 years
+M1 | 1.23x | 1.52x | 2.30x | 3.49x | 5.30x
+M2 | 1.26x | 1.59x | 2.53x | 4.06x | 6.46x
+M3 | 1.28x | 1.65x | 2.78x | 4.64x | 7.64x
+M4 | 1.31x | 1.73x | 3.01x | 5.33x | 9.13x
+M5 | 1.34x | 1.79x | 3.29x | 6.02x | 10.80x
+
+tolerable drawdown -35%: range from synthetic drawdowns =  M4~M5
+tolerable drawdown -35%: range from site and main-book values
+(M3 −25.4%, M4 −35.8%, M5 set equal to M4) =  M2~M3

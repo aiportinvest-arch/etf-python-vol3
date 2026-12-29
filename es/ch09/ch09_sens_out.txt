@@ -1,0 +1,44 @@
+[Sensibilidad 1] rotación del momentum | costo de rotación (al año)
+| long-only menos mercado, con costos | retenido | años a t=2
+  0.50 | 0.05% | +6.89% | 51.8% | 4.7 años
+  0.80 | 0.08% | +6.86% | 51.6% | 4.8 años
+  1.00 | 0.10% | +6.84% | 51.4% | 4.8 años
+  1.50 | 0.15% | +6.79% | 51.1% | 4.9 años
+  2.00 | 0.20% | +6.74% | 50.7% | 4.9 años
+  3.00 | 0.30% | +6.64% | 49.9% | 5.1 años
+
+[Sensibilidad 2] costo de operar | Valor | Tamaño | Rentab. | Mom. | Baja vol.
+(proporción retenida)
+  0.1% | 68% | 91% | 32% | 51% | -146%
+  0.3% | 66% | 89% | 30% | 49% | -158%
+  0.5% | 65% | 88% | 29% | 47% | -169%
+  1.0% | 60% | 85% | 26% | 41% | -197%
+
+[Sensibilidad 3] comisión | Valor | Tamaño | Rentab. | Mom. | Baja vol.
+(long-only menos mercado, con costos, al año)
+  0.15% | +2.17% | +2.82% | +1.61% | +6.79% | -1.29%
+  0.30% | +2.02% | +2.67% | +1.46% | +6.64% | -1.44%
+  0.50% | +1.82% | +2.47% | +1.26% | +6.44% | -1.64%
+
+[Sensibilidad 4] rezago de Newey-West (valor, long-only menos mercado,
+con costos) | rezago | t
+  0 | 2.06
+  3 | 1.86
+  6 | 1.79
+  12 | 1.67
+  24 | 1.53
+
+[Sensibilidad 5] autocorrelación phi (long-short de valor) | phi
+| t (simple) | t (Newey-West, 12) | simple / Newey-West
+  0.0 | 2.37 | 2.26 | 1.05
+  0.1 | 2.32 | 2.02 | 1.15
+  0.3 | 2.20 | 1.58 | 1.39
+  0.5 | 2.04 | 1.19 | 1.72
+
+[Sensibilidad 6] semilla | Valor | Tamaño | Rentab. | Mom. | Baja vol.
+(proporción retenida) | factores con t>2 en los últimos 10 años
+  9 | 68% | 91% | 32% | 51% | -146% | 1
+  10 | 78% | -222% | 33% | 49% | -5% | 1
+  11 | 81% | LS<0 | 32% | 55% | -29% | 1
+  12 | 94% | 117% | 25% | 51% | -22% | 1
+  13 | 69% | 108% | 24% | 52% | -324% | 1

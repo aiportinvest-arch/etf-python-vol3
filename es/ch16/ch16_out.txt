@@ -1,0 +1,74 @@
+[1] Estado de cuenta y tabla de retiros (solo valores del sitio)
+  estado de cuenta: 100M x (1 -10.0%) = KRW 90.0M
+             en pantalla 89.98M, pérdida -10.02M → tasa -10.02%
+  el mismo estado de cuenta por modelo (peores 12 meses x 100M):
+   M1 92.2M, M2 90.0M, M3 87.6M, M4 82.9M, M5 68.0M
+  retiros a mano: el saldo mediano a 10 años crece 20 años a r anual
+  (50% de la tabla de modelos) retirando lo mismo cada año
+   mod. tasa    saldo 10a   por año    30a a mano   mediana sitio  razón
+   M1 4%       337.2M     13.5M       616.0M        538.4M  1.14
+   M2 3%       367.9M     11.0M       971.2M        948.8M  1.02
+   M2 4%       367.9M     14.7M       820.4M        793.6M  1.03
+   M2 5%       367.9M     18.4M       669.5M        637.5M  1.05
+   M3 4%       399.7M     16.0M     1,079.6M      1,128.8M  0.96
+   M4 4%       434.0M     17.4M     1,476.1M      1,579.0M  0.93
+   M5 4%       489.8M     19.6M     2,173.0M      2,482.7M  0.88
+
+[2] Simulación de retiros (datos sintéticos, 1000 trayectorias)
+    aportar 1% durante 10 años → retirar monto fijo → año 30
+  modelo 2     agotado     10% más bajo       mediana 50%  (KRW)
+   3% anual      0.0%           429.3M         702.9M
+   └ sitio        0.0%           671.0M         948.8M
+   4% anual      0.0%           327.3M         574.4M
+   └ sitio        0.0%           540.5M         793.6M
+   5% anual      0.1%           218.8M         443.5M
+   └ sitio        0.0%           410.1M         637.5M
+  4% anual     agotado     10% más bajo       mediana 50%
+   M1             0.0%           293.8M         434.2M
+   └ sitio        0.0%           382.0M         538.4M
+   M2             0.0%           327.3M         574.4M
+   └ sitio        0.0%           540.5M         793.6M
+   M3             0.0%           348.3M         718.3M
+   └ sitio        0.0%           697.0M       1,128.8M
+   M4             0.0%           334.0M         861.6M
+   └ sitio        0.0%           816.3M       1,579.0M
+   M5             0.6%           275.2M       1,074.7M
+   └ sitio        0.1%           903.9M       2,482.7M
+
+[3] Rango común de dos personas (pregunta de la caída, 4×4)
+  (izq.: regla de pantalla 'el menor en ambos extremos' | der.: solo cruce)
+  yo \ otro        -10%  -20%  -35%  -50%  |  -10%  -20%  -35%  -50%
+   -10% (1~1)        1     1     1     1  |     1     1  nada  nada
+   -20% (1~2)        1   1~2   1~2   1~2  |     1   1~2     2  nada
+   -35% (2~3)        1   1~2   2~3   2~3  |  nada     2   2~3     3
+   -50% (3~4)        1   1~2   2~3   3~4  |  nada  nada     3   3~4
+  pantalla: mis celdas 2~3 llenas; la otra persona sigue vacía
+
+[4] Interpolación 3D (múltiplos de la tabla 3D del sitio, 100M = 1x)
+  celdas medianas (50%) del modelo 2:
+   0a 1.000, 5a 2.118, 10a 3.679, 20a 8.949, 30a 19.274, 40a 39.506
+  plazo    lineal (como la pantalla)  log-lineal    brecha
+    3 a    1.671x     167.1M     1.569x     156.9M    +6.5%
+    7 a    2.742x     274.2M     2.641x     264.1M    +3.8%
+   15 a    6.314x     631.4M     5.738x     573.8M   +10.0%
+   25 a   14.111x   1,411.2M    13.133x   1,313.3M    +7.4%
+   35 a   29.390x   2,939.0M    27.594x   2,759.4M    +6.5%
+  crecimiento anual entre celdas (mediana, con aportes, %):
+        5→10a    10→20a   20→30a   30→40a
+   M1     10.7      8.3      7.0      6.4
+   M2     11.7      9.3      8.0      7.4
+   M3     12.6     10.2      8.9      8.5
+   M4     13.4     11.1      9.9      9.6
+   M5     14.7     12.5     11.3     11.1
+  90% / 10% en la celda de 40 años:
+   M1 1.62x, M2 1.82x, M3 2.26x, M4 3.21x, M5 6.11x
+
+[5] Pantalla en wones y edición de EE. UU. (modelo 2, 10 años, 1%)
+   10%: won 3.168x   EE. UU. 2.988x   brecha -5.7%
+   50%: won 3.679x   EE. UU. 3.619x   brecha -1.6%
+   90%: won 4.247x   EE. UU. 4.360x   brecha +2.7%
+   60/40 mediana: won 4.179x   EE. UU. 4.049x
+   Edición de EE. UU., crisis (sobre $100,000):
+   Puntocom 2000–02 +660, Crisis 2008 -10,561, COVID 2020 -2,087, Tasas 2022 -14,171
+   → la edición de EE. UU. tiene su muestra (1990-07~) y sus activos
+     (acciones de EE. UU. e internacionales, Tesoro 10 años, Letras)

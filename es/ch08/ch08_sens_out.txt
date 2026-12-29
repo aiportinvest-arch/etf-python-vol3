@@ -1,0 +1,39 @@
+[Sensibilidad 1] 12 meses tras el primer recorte, finales cada
+0.5 pp (curva plana, 4.5%) | final | 3 años | 10 años | 10-3
+  3.0% | +8.11% | +17.32% | +9.21 pp
+  3.5% | +6.88% | +12.77% | +5.89 pp
+  4.0% | +5.67% | +8.50% | +2.83 pp
+  4.5% | +4.49% | +4.49% | +0.00 pp
+  5.0% | +3.33% | +0.72% | -2.62 pp
+
+[Sensibilidad 2] Forma de la curva: cuánto deben bajar los
+rendimientos en 12 meses para que 10 años supere a 3 (paralelo)
+  3 años | 10 años | brecha 10-3 | cambio de equilibrio
+  5.0% | 4.3% | -0.7 pp | -0.13 pp
+  4.8% | 4.5% | -0.3 pp | -0.06 pp
+  4.5% | 4.5% | +0.0 pp | -0.00 pp
+  4.2% | 4.7% | +0.5 pp | +0.10 pp
+  4.0% | 5.0% | +1.0 pp | +0.20 pp
+
+[Sensibilidad 3] Velocidad del alza de 0.7% a 4.5% | duración |
+caída 10 años | recupera | caída 30 años | recupera (en 96 meses)
+  6 meses | -27.6% | no | -55.4% | no
+  12 meses | -26.6% | no | -54.4% | no
+  24 meses | -24.6% | no | -53.0% | no
+  48 meses | -20.7% | no | -50.4% | no
+
+[Sensibilidad 4] Nivel y convexidad (30 años, +/-1 pp en un mes) |
+inicio | +1 pp | -1 pp | ganancia/pérdida
+  2% | -19.5% | +26.0% | 1.33x
+  3% | -17.1% | +22.7% | 1.32x
+  5% | -13.4% | +17.8% | 1.32x
+  8% | -9.7% | +13.1% | 1.36x
+
+[Sensibilidad 5] Semilla (datos sintéticos) | semilla |
+corr. móvil positiva | ambos negativos (infl. alta) |
+ambos negativos (resto)
+  8 | 41.0% | 35.0% | 2.5%
+  9 | 38.7% | 20.0% | 0.0%
+  10 | 36.8% | 15.0% | 0.0%
+  11 | 37.4% | 5.0% | 0.0%
+  12 | 39.9% | 25.0% | 0.0%

@@ -1,0 +1,33 @@
+Setup: months 440, fit span first 143 months, inflation swing AMP=0.1, pass mark ±1.5%
+Synthetic data: mean true volatility 16.3%, mean synthetic VIX 20.4%, mean VIX/true, fit span 1.324, test span 1.217
+First design (k=1.00), 2% OTM synthetic - actual = +5.71%/yr (whole span)
+
+k | Gap, fit span | Gap, test span | Verdict
+0.50 | -6.18% | -8.38% | fail
+0.55 | -5.05% | -7.20% | fail
+0.60 | -3.87% | -5.97% | fail
+0.65 | -2.65% | -4.70% | fail
+0.70 | -1.40% | -3.39% | fail
+0.75 | -0.10% | -2.04% | fail
+0.80 | +1.22% | -0.66% | pass
+0.85 | +2.58% | +0.76% | pass
+0.90 | +3.97% | +2.20% | fail
+0.95 | +5.38% | +3.67% | fail
+1.00 | +6.82% | +5.17% | fail
+k* chosen on the fit span = 0.75
+k* tested at the money (ATM), whole span: gap -1.51% -> fail
+
+Item | Value (k*, ATM, 100% cover, fee 0.35%, option cost 2%)
+Index total return (annual) | 7.1%
+Covered call total return (annual) | 3.1%
+Payout rate (all paid out, annual) | 23.0%
+Payout rate (cap 1%/month, annual) | 12.0%
+Principal change after payout (capped, annual) | -8.6%
+Up capture | 46%
+Down capture | 48%
+
+20 years of retirement (17 starts, 12 months apart, real at 2.5% inflation, starting sum 1)
+A spends covered call payouts: real principal left, median 0.10, min 0.08
+B sells the index for the same money: median 0.49, min 0.18
+C takes 4% of the starting sum from the index: median 1.12, min 0.62
+Share of windows where B has more left than A = 100%

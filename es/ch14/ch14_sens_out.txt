@@ -1,0 +1,32 @@
+Sens. 1. Cuatro límites según W (la apuesta de KRW 100M es 1/W del patrimonio), cara +30M
+W | -10M | -15M | -20M | -25M
+1 | 6.33 | 3.30 | 1.67 | 0.66
+1.5 | 9.38 | 4.91 | 2.50 | 1.00
+2 | 12.43 | 6.52 | 3.32 | 1.33
+3 | 18.53 | 9.73 | 4.97 | 2.00
+5 | 30.73 | 16.15 | 8.26 | 3.33
+10 | 61.20 | 32.19 | 16.48 | 6.66
+
+Sens. 2. Cuatro límites según la ganancia de cara (W=1)
+cara | -10M | -15M | -20M | -25M
++20M | 4.91 | 1.67 | nunca (toda γ>0) | nunca (toda γ>0)
++25M | 5.79 | 2.66 | 1.00 | nunca (toda γ>0)
++30M | 6.33 | 3.30 | 1.67 | 0.66
++40M | 6.90 | 4.05 | 2.49 | 1.50
++50M | 7.18 | 4.46 | 2.96 | 2.00
+
+Sens. 3. Ocho variantes de la regla: coincidencias con las tres capturas (-10, -35, -50%)
+caída | vecino | límite | -10% | -20% | -35% | -50% | coincide
+más profunda | un nivel abajo | <= | Modelo 1 | Modelos 1–2 | Modelos 2–3 | Modelos 3–4 | 3/3
+más profunda | un nivel abajo | < | Modelo 1 | Modelos 1–2 | Modelos 2–3 | Modelos 3–4 | 3/3
+más profunda | solo el tope | <= | Modelo 1 | Modelo 2 | Modelo 3 | Modelo 4 | 1/3
+más profunda | solo el tope | < | Modelo 1 | Modelo 2 | Modelo 3 | Modelo 4 | 1/3
+solo won | un nivel abajo | <= | Modelo 1 | Modelos 3–4 | Modelos 4–5 | Modelos 4–5 | 1/3
+solo won | solo el tope | <= | Modelo 1 | Modelo 4 | Modelo 5 | Modelo 5 | 1/3
+solo dólar | un nivel abajo | <= | Modelo 1 | Modelos 1–2 | Modelos 2–3 | Modelos 3–4 | 3/3
+solo dólar | solo el tope | <= | Modelo 1 | Modelo 2 | Modelo 3 | Modelo 4 | 1/3
+
+Sens. 4. Los dos mayores CE según los datos sintéticos (semillas 1-20)
+γ 0.66: igual que la pantalla 18/20 | conteo: (5,4) x18, (3,4) x1, (4,3) x1
+γ 2.35: igual que la pantalla 14/20 | conteo: (5,4) x14, (3,2) x2, (4,3) x2, (4,5) x2
+γ 8: igual que la pantalla 8/20 | conteo: (3,2) x8, (1,2) x3, (3,4) x3, (2,1) x2, (4,3) x2, (2,3) x2

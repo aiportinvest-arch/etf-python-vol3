@@ -1,0 +1,37 @@
+[Sensibilidad 1] Ancho de banda (60% acciones, USD) | rend. |
+vol | caída máx. | rotación/año | reequilibrios | CE(g=3)
+  ±2 pp | 7.75% | 9.2% | -23.7% | 10.0% | 113 | 6.85%
+  ±5 pp | 7.80% | 9.2% | -23.3% | 5.5% | 30 | 6.89%
+  ±10 pp | 7.85% | 9.5% | -24.6% | 3.2% | 9 | 6.89%
+  ±20 pp | 7.87% | 10.2% | -29.0% | 1.4% | 2 | 6.77%
+
+[Sensibilidad 2] Costo por rotación | rend. mensual | trimestral |
+anual | banda 5 pp | mensual menos anual
+  0.1% | 7.73% | 7.75% | 7.72% | 7.80% | +0.01 pp
+  0.5% | 7.64% | 7.70% | 7.69% | 7.77% | -0.05 pp
+  1.0% | 7.53% | 7.64% | 7.66% | 7.74% | -0.13 pp
+  2.0% | 7.32% | 7.51% | 7.60% | 7.68% | -0.29 pp
+
+[Sensibilidad 3] Menor rendimiento de acciones de EE. UU. (100%,
+escalonado 12 meses, ventanas de 10 años) | media arit./año |
+gana de una vez | mediana | peor arrepentimiento
+  -0.000/mes | 9.9% | 67.4% | +3.9% | -19.9%
+  -0.003/mes | 6.3% | 57.9% | +1.8% | -21.5%
+  -0.006/mes | 2.7% | 46.9% | -0.5% | -23.2%
+  -0.009/mes | -0.9% | 33.6% | -3.1% | -24.9%
+
+[Sensibilidad 4] Horizonte (100% acciones, 12 meses) | ventanas |
+gana de una vez | mediana | peor arrepentimiento
+  3 años | 685 | 64.2% | +2.9% | -20.6%
+  5 años | 661 | 64.4% | +2.7% | -20.2%
+  10 años | 601 | 67.4% | +3.9% | -19.9%
+  15 años | 541 | 72.3% | +4.8% | -19.8%
+
+[Sensibilidad 5] Semilla (100% acciones, 12 meses, 10 años) |
+gana de una vez | mediana | peor arrepentimiento |
+rendimiento mensual menos anual (60%)
+  7 | 67.4% | +3.9% | -19.9% | +0.01 pp
+  8 | 52.7% | +0.7% | -19.9% | -0.08 pp
+  9 | 57.4% | +1.6% | -18.7% | +0.04 pp
+  10 | 50.1% | +0.0% | -20.5% | +0.08 pp
+  11 | 64.9% | +2.4% | -25.4% | +0.01 pp

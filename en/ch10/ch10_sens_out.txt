@@ -1,0 +1,34 @@
+Columns: return | max drawdown | CE(γ=8) | mean satellite
+| tracking error | histories with CE8 above core
+Core only | 6.9% | -24.4% | 2.8% | 0.0% | 0.4% | 0/20
+
+[1] Size of the conviction bet
+conviction 0.30 | 7.2% | -42.6% | -4.3% | 30.0% | 7.9% | 0/20
+conviction 0.20 | 7.2% | -36.1% | -1.3% | 20.0% | 5.3% | 0/20
+conviction 0.10 | 7.1% | -29.8% | 1.1% | 10.0% | 2.7% | 0/20
+conviction 0.05 | 7.0% | -26.8% | 2.0% | 5.0% | 1.4% | 0/20
+
+[2] Evidence step
+evidence 0.05 | 6.9% | -25.2% | 2.5% | 1.4% | 0.7% | 0/20
+evidence 0.10 | 6.9% | -26.0% | 2.3% | 2.8% | 1.2% | 0/20
+evidence 0.20 | 6.9% | -27.9% | 1.7% | 5.6% | 2.2% | 0/20
+
+[3] Conviction look-back (months)
+conviction 120 mo | 7.2% | -42.6% | -4.3% | 30.0% | 7.9% | 0/20
+conviction 60 mo | 7.0% | -41.1% | -4.1% | 30.0% | 7.7% | 0/20
+conviction 36 mo | 7.2% | -40.7% | -3.8% | 30.0% | 7.6% | 0/20
+
+[4] Benchmark: 70/30 monthly (original) vs yearly (as simulate)
+Core only | TE vs monthly 0.38% | TE vs yearly 0.00%
+Evidence | TE vs monthly 0.68% | TE vs yearly 0.52%
+Conviction | TE vs monthly 7.89% | TE vs yearly 7.83%
+
+[5] Adding a real edge (+a a month) to the theme satellite
+a=0.000 | evidence | 6.9% | -25.2% | 2.5% | 1.4% | 0.7% | 0/20
+        || conviction | 7.2% | -42.6% | -4.3% | 30.0% | 7.9% | 0/20
+a=0.002 | evidence | 6.9% | -25.2% | 2.5% | 1.7% | 0.7% | 0/20
+        || conviction | 7.3% | -41.4% | -3.5% | 30.0% | 7.5% | 0/20
+a=0.004 | evidence | 6.9% | -25.2% | 2.5% | 2.1% | 0.7% | 0/20
+        || conviction | 8.1% | -38.6% | -1.9% | 30.0% | 6.8% | 0/20
+a=0.008 | evidence | 7.1% | -25.2% | 2.6% | 3.2% | 0.8% | 0/20
+        || conviction | 9.6% | -32.3% | 1.3% | 30.0% | 5.7% | 4/20

@@ -1,0 +1,31 @@
+[Sensibilidad 1] Aportación mensual (comisión 0.10%, distr. 1.8%)
+Cambio                    Antes    A      B      C      D
+KRW 300,000 al mes         2.33   2.05   2.11   2.14   2.40   D-B +0.29  C-B +0.03
+KRW 500,000 al mes         2.33   2.05   2.11   2.14   2.40   D-B +0.29  C-B +0.03
+KRW 750,000 al mes         2.33   2.04   2.11   2.13   2.40   D-B +0.29  C-B +0.02
+KRW 1,000,000 al mes       2.33   2.04   2.11   2.13   2.33   D-B +0.22  C-B +0.02
+KRW 1,500,000 al mes       2.33   2.04   2.11   2.12   2.26   D-B +0.15  C-B +0.02
+
+[Sensibilidad 2] Distribución anual (KRW 500,000 al mes)
+Cambio                    Antes    A      B      C      D
+Distribución 0.0%          1.89   1.70   1.76   1.81   2.01   D-B +0.26  C-B +0.05
+Distribución 1.8%          2.33   2.05   2.11   2.14   2.40   D-B +0.29  C-B +0.03
+Distribución 3.5%          2.86   2.44   2.50   2.52   2.85   D-B +0.35  C-B +0.02
+
+[Sensibilidad 3] Exención ISA de KRW 4 millones (500,000 al mes)
+Cambio                    Antes    A      B      C      D
+ISA exenta KRW 4 mill.     2.33   2.05   2.11   2.14   2.40   D-B +0.29  C-B +0.03
+
+[Sensibilidad 4] Tipo marginal sobre la ganancia que pasa de KRW
+20 millones al vender todo junto (afecta a B)
+Cambio                    Antes    A      B      C      D
+Tipo marginal 26.4%        2.33   2.05   2.01   2.14   2.40   D-B +0.38  C-B +0.12
+Tipo marginal 38.5%        2.33   2.05   1.91   2.14   2.40   D-B +0.49  C-B +0.23
+Tipo marginal 49.5%        2.33   2.05   1.81   2.14   2.40   D-B +0.58  C-B +0.32
+
+[Sensibilidad 5] Semilla de los datos sintéticos (500,000 al mes)
+Cambio                    Antes    A      B      C      D
+Semilla 1                  4.59   3.78   3.98   4.07   4.64   D-B +0.66  C-B +0.10
+Semilla 2                  2.25   1.98   2.04   2.06   2.31   D-B +0.28  C-B +0.03
+Semilla 3                  2.25   1.98   2.04   2.07   2.32   D-B +0.28  C-B +0.03
+Semilla 5                  2.33   2.05   2.11   2.14   2.40   D-B +0.29  C-B +0.03

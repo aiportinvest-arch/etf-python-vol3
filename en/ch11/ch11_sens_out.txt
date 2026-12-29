@@ -1,0 +1,36 @@
+Check (seed 8660, months 6/60/168/240): original -0.01998, -0.00312, +0.00006, -0.00051
+  fast -0.01998, -0.00312, +0.00006, -0.00051
+first promotion: original 168 / fast 168
+
+[1] True monthly excess and months to promotion:
+200 synthetic strategies, seeds 8660-8859, up to 240 months
+excess | promoted by 24 | by 60 | by 120 | by 240
+| median month of those promoted
++0.000 | 4% | 4% | 4% | 5% | 14.5
++0.004 | 6% | 14% | 32% | 66% | 124
++0.010 | 32% | 84% | 100% | 100% | 34.0
++0.020 | 94% | 100% | 100% | 100% | 12.0
+
+[2] Moving-average window (months), seed 11 index, sma rule
+window | return - hold | max drawdown | switches/yr | cut hit rate
+6 | -0.2pp | -26.8% | 2.3 | 42%
+8 | +0.5pp | -22.8% | 1.7 | 44%
+10 | +0.8pp | -26.9% | 1.6 | 49%
+12 | +1.1pp | -26.1% | 1.1 | 58%
+20 | -0.0pp | -30.4% | 1.1 | 40%
+
+[3] Cost, seed 11 index, annual return - hold
+cost | sma10 | tsmom12 | voltarget | ensemble
+0.0% | +1.01pp | +0.00pp | -0.13pp | +0.35pp
+0.1% | +0.84pp | -0.11pp | -0.25pp | +0.23pp
+0.3% | +0.49pp | -0.35pp | -0.48pp | -0.03pp
+1.0% | -0.70pp | -1.18pp | -1.27pp | -0.93pp
+
+[4] 20 other histories of the index (seeds 11-30)
+hold | mean return 8.2% | mean max drawdown -55.1%
+rule | histories beating hold | mean return gap
+| mean max drawdown | shallower drawdown | mean cut hit rate
+sma10 | 11/20 | +0.30pp | -23.8% | 20/20 | 44%
+tsmom12 | 8/20 | +0.09pp | -23.4% | 20/20 | 41%
+voltarget | 13/20 | +0.29pp | -39.2% | 20/20 | 43%
+ensemble | 10/20 | +0.31pp | -21.8% | 20/20 | 43%

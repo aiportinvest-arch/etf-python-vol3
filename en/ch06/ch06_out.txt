@@ -1,0 +1,28 @@
+Synthetic 344 months (1998-01 to 2026-08), seed 6, first carry 2.7%, friction 0.20%, fee 0.10%
+In USD: stocks 12.5%/yr, bonds 2.9%/yr, KRW/USD cumulative change -0.0%
+
+[Table 1] Performance and certainty equivalent
+Asset  Type      Return    Vol  Max DD  Underwater  CE(g=3)  CE(g=5)
+Stock  unhedged  12.4%  11.3%  -17.3%          21    11.0%     9.7%
+Stock  hedged    13.6%  15.4%  -27.0%          33    10.9%     8.4%
+Bond   unhedged   2.8%  13.1%  -38.6%         111     1.1%    -0.6%
+Bond   hedged     3.9%   7.2%  -14.6%          47     3.3%     2.8%
+
+[Table 2] How much they move with the exchange rate
+  Correlation with FX: stocks -0.68, bonds +0.03
+  31 months with stocks down more than 5%: mean FX change +5.3%, mean stock (USD) -7.1%
+  Worst 12 months for stocks (2017-03 to 2018-02): USD -26.6%, unhedged -8.1%, hedged -26.1%
+
+[Table 3] 60-month windows, hedged minus unhedged annual return
+  Stocks: 285 windows, p10 -5.6%p, median +1.0%p, p90 +8.2%p, hedged better 56%
+  Bonds: 285 windows, p10 -5.6%p, median +0.9%p, p90 +7.0%p, hedged better 56%
+
+[Table 4] Carry by segment and stock (hedged - unhedged), annual
+  1998-01 to 2007-12  carry +2.7%p  H-UH -1.8%p  FX cumulative +50.8%
+  2008-01 to 2019-12  carry +1.0%p  H-UH +3.9%p  FX cumulative -26.3%
+  2020-01 to 2022-12  carry +0.5%p  H-UH -3.6%p  FX cumulative +10.6%
+  2023-01 to 2026-08  carry -1.5%p  H-UH +4.2%p  FX cumulative -18.6%
+
+[Table 5] Extra cost implied by the main book's validation (arithmetic)
+  45-month cumulative: actual -13.8%, model -10.8% -> actual lags by -0.91%p a year
+  Adding this to the model friction 0.20% gives 1.11% a year

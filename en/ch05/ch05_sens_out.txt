@@ -1,0 +1,31 @@
+[Sensitivity 1] Monthly contribution (fee 0.10%, distribution 1.8%)
+Change                   Pre-tax   A      B      C      D
+KRW 300,000 a month        2.33   2.05   2.11   2.14   2.40   D-B +0.29  C-B +0.03
+KRW 500,000 a month        2.33   2.05   2.11   2.14   2.40   D-B +0.29  C-B +0.03
+KRW 750,000 a month        2.33   2.04   2.11   2.13   2.40   D-B +0.29  C-B +0.02
+KRW 1,000,000 a month      2.33   2.04   2.11   2.13   2.33   D-B +0.22  C-B +0.02
+KRW 1,500,000 a month      2.33   2.04   2.11   2.12   2.26   D-B +0.15  C-B +0.02
+
+[Sensitivity 2] Annual distribution yield (KRW 500,000 a month)
+Change                   Pre-tax   A      B      C      D
+Yield 0.0%                 1.89   1.70   1.76   1.81   2.01   D-B +0.26  C-B +0.05
+Yield 1.8%                 2.33   2.05   2.11   2.14   2.40   D-B +0.29  C-B +0.03
+Yield 3.5%                 2.86   2.44   2.50   2.52   2.85   D-B +0.35  C-B +0.02
+
+[Sensitivity 3] ISA tax-free KRW 4 million (KRW 500,000 a month)
+Change                   Pre-tax   A      B      C      D
+ISA tax-free KRW 4M        2.33   2.05   2.11   2.14   2.40   D-B +0.29  C-B +0.03
+
+[Sensitivity 4] Marginal rate on gains over KRW 20 million when all
+is sold at once (matters for B)
+Change                   Pre-tax   A      B      C      D
+Marginal rate 26.4%        2.33   2.05   2.01   2.14   2.40   D-B +0.38  C-B +0.12
+Marginal rate 38.5%        2.33   2.05   1.91   2.14   2.40   D-B +0.49  C-B +0.23
+Marginal rate 49.5%        2.33   2.05   1.81   2.14   2.40   D-B +0.58  C-B +0.32
+
+[Sensitivity 5] Seed of the synthetic returns (KRW 500,000 a month)
+Change                   Pre-tax   A      B      C      D
+Seed 1                     4.59   3.78   3.98   4.07   4.64   D-B +0.66  C-B +0.10
+Seed 2                     2.25   1.98   2.04   2.06   2.31   D-B +0.28  C-B +0.03
+Seed 3                     2.25   1.98   2.04   2.07   2.32   D-B +0.28  C-B +0.03
+Seed 5                     2.33   2.05   2.11   2.14   2.40   D-B +0.29  C-B +0.03

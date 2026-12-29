@@ -1,0 +1,37 @@
+[A] Media mensual menor (caída 1%, comisión 0.1%, semilla 1)
+Caso | Múltiplo mediano | Múltiplo 5% | Bajo lo aportado | Mínimo del camino | Tramo más largo debajo
+media 0.0095 | 1.88 | 1.22 | 0.1% | 0.57 | 67 meses
+media 0.008 | 1.51 | 1.00 | 5.0% | 0.54 | 69 meses
+media 0.006 | 1.14 | 0.78 | 34.5% | 0.48 | 151 meses
+media 0.004 | 0.89 | 0.62 | 56.6% | 0.42 | 203 meses
+
+[B] Cambia la probabilidad de caída (media mensual 0.0095)
+Caso | Múltiplo mediano | Múltiplo 5% | Bajo lo aportado | Mínimo del camino | Tramo más largo debajo
+prob. de caída 0.0 | 2.49 | 1.52 | 0.0% | 0.72 | 58 meses
+prob. de caída 0.01 | 1.88 | 1.22 | 0.1% | 0.57 | 67 meses
+prob. de caída 0.02 | 1.49 | 1.08 | 1.1% | 0.57 | 67 meses
+prob. de caída 0.03 | 1.35 | 0.90 | 12.5% | 0.53 | 69 meses
+
+[C] Cambia la comisión anual (media mensual 0.0095)
+Caso | Múltiplo mediano | Múltiplo 5% | Bajo lo aportado | Mínimo del camino | Tramo más largo debajo
+comisión 0.1% | 1.88 | 1.22 | 0.1% | 0.57 | 67 meses
+comisión 0.5% | 1.79 | 1.16 | 0.8% | 0.57 | 68 meses
+comisión 1.0% | 1.69 | 1.10 | 1.4% | 0.56 | 69 meses
+comisión 2.0% | 1.49 | 0.99 | 5.4% | 0.53 | 69 meses
+
+[D] Mismo escenario, solo cambia la semilla
+Caso | Múltiplo mediano | Múltiplo 5% | Bajo lo aportado | Mínimo del camino | Tramo más largo debajo
+semilla 1 | 1.88 | 1.22 | 0.1% | 0.57 | 67 meses
+semilla 2 | 2.22 | 1.10 | 1.6% | 0.56 | 130 meses
+semilla 3 | 2.04 | 1.40 | 0.0% | 0.73 | 34 meses
+semilla 4 | 2.44 | 1.49 | 0.0% | 0.75 | 37 meses
+semilla 5 | 2.49 | 1.51 | 0.0% | 0.72 | 60 meses
+
+[E] Tipo Japón (media mensual 0.006), solo cambia la semilla
+Caso | Múltiplo mediano | Múltiplo 5% | Bajo lo aportado | Mínimo del camino | Tramo más largo debajo
+semilla 1 | 1.14 | 0.78 | 34.5% | 0.48 | 151 meses
+semilla 2 | 1.38 | 0.72 | 34.9% | 0.49 | 147 meses
+semilla 3 | 1.25 | 0.89 | 15.6% | 0.67 | 101 meses
+semilla 4 | 1.47 | 0.94 | 8.8% | 0.69 | 54 meses
+semilla 5 | 1.50 | 0.94 | 9.8% | 0.63 | 82 meses
+

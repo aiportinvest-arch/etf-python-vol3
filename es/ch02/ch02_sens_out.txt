@@ -1,0 +1,42 @@
+[A] Cambiar AMP, el vaivén de la inflación del VIX (semilla 2)
+AMP | VIX/real (ajuste) | VIX/real (prueba) | k* | Brecha, ajuste | Brecha, prueba | Veredicto
+0.00 | 1.253 | 1.251 | 0.80 | +0.05% | +0.03% | pasa
+0.05 | 1.288 | 1.234 | 0.80 | +0.63% | -0.32% | pasa
+0.10 | 1.324 | 1.217 | 0.75 | -0.10% | -2.04% | falla
+0.20 | 1.395 | 1.183 | 0.70 | -0.39% | -3.95% | falla
+
+[B] Nueve mezclas de precio y cobertura (k*=0.75, comisión 0.35%, costo de opción 2%, todo repartido)
+Precio | Cobert. | Rend. total | Tasa de reparto | Capital tras repartir | Captura alza | Captura baja
+0% OTM | 100% | 3.1% | 23.0% | -18.3% | 46% | 48%
+0% OTM | 50% | 5.1% | 12.4% | -7.2% | 73% | 74%
+0% OTM | 30% | 5.8% | 8.2% | -2.5% | 83% | 85%
+2% OTM | 100% | 4.4% | 13.6% | -8.9% | 67% | 71%
+2% OTM | 50% | 5.7% | 7.7% | -2.1% | 83% | 86%
+2% OTM | 30% | 6.2% | 5.3% | +0.7% | 90% | 92%
+5% OTM | 100% | 5.6% | 6.2% | -0.8% | 85% | 89%
+5% OTM | 50% | 6.2% | 4.0% | +2.1% | 92% | 95%
+5% OTM | 30% | 6.5% | 3.1% | +3.2% | 95% | 97%
+(rendimiento total del índice en el mismo tramo 7.1%)
+
+[C] Pérdida al vender la opción (ATM, cobertura 100%)
+Costo de opción | Rend. total call cubierta | Brecha vs índice
+0% | 3.5% | -3.6%
+2% | 3.1% | -4.0%
+5% | 2.4% | -4.7%
+10% | 1.3% | -5.8%
+
+[D] Tope mensual de reparto (ATM, cobertura 100%): capital real del jubilado A a los 20 años, mediana
+Tope (mensual) | Tasa de reparto | Capital tras repartir | Mediana A | Mediana B
+0.6% | 7.2% | -4.1% | 0.26 | 0.84
+0.8% | 9.6% | -6.4% | 0.16 | 0.63
+1.0% | 12.0% | -8.6% | 0.10 | 0.49
+1.2% | 14.3% | -10.6% | 0.06 | 0.39
+sin tope | 23.0% | -18.3% | 0.01 | 0.24
+
+[E] Mismo escenario (AMP 0.10), solo cambia la semilla
+Semilla | k* | Brecha, ajuste | Brecha, prueba | Veredicto
+2 | 0.75 | -0.10% | -2.04% | falla
+3 | 0.75 | -0.24% | -2.16% | falla
+4 | 0.75 | -0.18% | -1.96% | falla
+5 | 0.75 | -0.16% | -1.82% | falla
+6 | 0.75 | -0.15% | -2.28% | falla

@@ -1,0 +1,92 @@
+[1] Cómo encajan los números de la pantalla (solo valores del sitio)
+  ganancia/pérdida en crisis / 100M  vs  'Resultado del periodo'
+   M1  +2.09→ +2.1 igual | -2.41→ -2.4 igual | -7.66→ -7.7 igual
+   M2  -3.51→ -3.5 igual | -5.16→ -5.2 igual |-10.02→-10.0 igual
+   M3  -8.98→ -9.0 igual | -7.90→ -7.9 igual |-12.38→-12.4 igual
+   M4 -15.93→-15.9 igual |-11.78→-11.8 igual |-13.92→-13.9 igual
+   M5 -27.03→-27.0 igual |-17.53→-17.5 igual |-16.48→-16.5 igual
+  15 de 15 celdas coinciden tras redondear
+  resultado 10/50/90 vs fila de 10 años 3D: 5 de 5 modelos iguales
+  aportado = 100M + 1.0% x 120 meses = KRW 220.0M (igual que la pantalla de metas, KRW 220M)
+  r despejada de los montos, 'crecer r al año' (paréntesis: tabla de modelos)
+   modelo  10%          50%          90%       50% / aportado
+   M1   4.1( 4.2)   5.8( 6.2)   7.4( 6.9)    1.53x
+   M2   5.0( 5.8)   7.0( 7.0)   8.9( 7.7)    1.67x
+   M3   5.5( 7.1)   8.1( 7.8)  10.8( 8.8)    1.82x
+   M4   5.7( 7.6)   9.2( 8.8)  13.1(10.4)    1.97x
+   M5   5.4( 7.5)  10.9(10.0)  16.7(13.3)    2.23x
+   60/40 50% KRW 417.9M -> 8.7% al año (tabla de modelos 60/40: 8.4%)
+
+[2] Rendimientos sintéticos en wones 2001-01~2026-08 (308 meses, semilla 20260923)
+  Acc. EE. UU. (won) anual   7.7%  volatilidad  13.4%
+  Acciones coreanas  anual   8.0%  volatilidad  19.2%
+  Bono a 10 años     anual   4.7%  volatilidad   4.6%
+  Depósito           anual   2.8%  volatilidad   0.2%
+  periodos de crisis: Crisis 2008 2007-11~2009-02, 2020 COVID 2020-01~2020-03, Alza tasas 2022 2022-01~2022-12
+  Sobre KRW 100M (sintético). Celda: resultado (10,000 KRW), caída %, recup. meses
+        Crisis 2008         2020 COVID         Alza tasas 2022    | sitio (10,000 KRW)
+   M1    +242  -0.6   1 |   -167  -3.3   3 |   -762  -7.6  33 | +209/-241/-766
+   M2    -285  -2.8   1 |   -355  -5.9   4 |   -941  -9.4  32 | -351/-516/-1002
+   M3    -794  -7.9  25 |   -543  -8.5   4 |  -1120 -11.2  32 | -898/-790/-1238
+   M4   -1485 -14.8  34 |   -788 -11.8  15 |  -1217 -12.2  31 | -1593/-1178/-1392
+   M5   -2541 -25.4  41 |  -1170 -16.7  15 |  -1361 -13.6  31 | -2703/-1753/-1648
+   B60  -1158 -11.6  31 |   -668 -10.1  15 |  -1169 -11.7  32 | 
+
+[3] Rango a 10 años: bootstrap estacionario, bloque medio 12 m, 2000 tray., aporte 1% al mes
+  aportado KRW 220.0M
+  modelo (KRW)        10%         50%         90%   bajo aporte
+   M1             280.2M      322.7M      375.2M     0.0%
+   └ sitio        296.6M      337.2M      377.5M     0.0%
+   M2             281.5M      342.2M      427.5M     0.1%
+   └ sitio        316.8M      367.9M      424.7M     0.0%
+   M3             277.6M      362.2M      487.7M     0.4%
+   └ sitio        329.3M      399.7M      487.0M     0.0%
+   M4             267.8M      380.5M      563.2M     2.0%
+   └ sitio        333.4M      434.0M      576.3M     0.0%
+   M5             246.4M      403.7M      703.1M     5.6%
+   └ sitio        327.5M      489.8M      754.3M     1.0%
+   B60            273.1M      372.0M      526.1M     1.1%
+   M5:trend       259.6M      378.8M      634.4M     2.1%
+  sitio 60/40(50%): KRW 417.9M
+
+[4] Superponer: siguiendo la señal (una historia sintética)
+        2008 (10k KRW)  2020 (10k KRW)  2022 (10k KRW) | dif. CE(γ=2.35)
+   M1    +242→  +705 |  -167→  -171 |  -762→  -570 | -0.13%p
+   M2    -285→  +548 |  -355→  -361 |  -941→  -600 | -0.13%p
+   M3    -794→  +396 |  -543→  -552 | -1120→  -630 | -0.07%p
+   M4   -1485→  +120 |  -788→  -801 | -1217→  -534 | +0.11%p
+   M5   -2541→  -287 | -1170→ -1188 | -1361→  -390 | +0.68%p
+  valores del sitio M5: 2008 −2,703→−552, 2020 −1,753→−643,
+                  2022 −1,648→−1,365 (10,000 KRW), dif. CE −0.16%
+  Dos mayores equivalentes ciertos (pesos fijos, sintético):
+   γ 0.66  1.º M5  2.º M4  brecha 0.78pp
+   γ 2.35  1.º M4  2.º M5  brecha 0.11pp
+   γ 8     1.º M2  2.º M3  brecha 0.09pp
+  referencia del sitio: γ 0.66 → modelos 5·4, γ 2.35 → 5·4, γ 8 → 3·2
+
+[5] La frase 'Por qué este rango'
+    (regla con las caídas del sitio, cotejada palabra por palabra)
+  caída −10% → rango 1~1 | mismo texto
+    Modelo publicado más cercano a sus respuestas: Modelo 1
+    Pregunta de la caída → hasta el modelo 1 — el cálculo de largo plazo de EE. UU.
+    (1934–) muestra una caída máxima de −17.5%, más profunda que el −10% que eligió,
+    por eso se excluyen el modelo 2 y los superiores (se usa la más profunda de las
+    dos)
+  caída −20% → rango 1~2 | sin captura (no verificado)
+    Rango más cercano a sus respuestas: Modelos 1–2
+    Pregunta de la caída → hasta el modelo 2 — el cálculo de largo plazo de EE. UU.
+    (1934–) muestra una caída máxima de −25.4%, más profunda que el −20% que eligió,
+    por eso se excluyen el modelo 3 y los superiores (se usa la más profunda de las
+    dos)
+  caída −35% → rango 2~3 | mismo texto
+    Rango más cercano a sus respuestas: Modelos 2–3
+    Pregunta de la caída → hasta el modelo 3 — el cálculo de largo plazo de EE. UU.
+    (1934–) muestra una caída máxima de −35.8%, más profunda que el −35% que eligió,
+    por eso se excluyen el modelo 4 y los superiores (se usa la más profunda de las
+    dos)
+  caída −50% → rango 3~4 | mismo texto
+    Rango más cercano a sus respuestas: Modelos 3–4
+    Pregunta de la caída → hasta el modelo 4 — el cálculo de largo plazo de EE. UU.
+    (1934–) muestra una caída máxima de −51.0%, más profunda que el −50% que eligió,
+    por eso se excluyen el modelo 5 y los superiores (se usa la más profunda de las
+    dos)

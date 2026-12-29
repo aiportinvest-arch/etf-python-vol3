@@ -1,0 +1,32 @@
+[A] Cambiar la tasa corta (L=3, semilla 3)
+Caso | 1a: Lx supera L x índice | 1a: <1x | 1a: -90% | 10a: Lx supera L x índice | 10a: <1x | 10a: -90% | Pend. arrastre | R cuadrado | Rend. 40 años (Lx)
+tasa 0% | 32.3% | 42.5% | 0.2% | 0.0% | 44.7% | 43.1% | 1.012 | 1.000 | +7.9%
+tasa 3% | 15.2% | 48.3% | 0.2% | 0.0% | 49.7% | 43.9% | 1.013 | 1.000 | +1.6%
+tasa 5% | 10.0% | 52.8% | 1.5% | 0.0% | 51.9% | 44.2% | 1.013 | 1.000 | -2.4%
+
+[B] Quitar 40% de la lista de volatilidades (misma semilla)
+Caso | 1a: Lx supera L x índice | 1a: <1x | 1a: -90% | 10a: Lx supera L x índice | 10a: <1x | 10a: -90% | Pend. arrastre | R cuadrado | Rend. 40 años (Lx)
+con 40% | 15.2% | 48.3% | 0.2% | 0.0% | 49.7% | 43.9% | 1.013 | 1.000 | +1.6%
+(años sorteados de la lista sin 40%: 10%: 10, 12%: 10, 14%: 6, 18%: 9, 26%: 5)
+sin 40% | 17.9% | 50.9% | 0.0% | 0.0% | 48.9% | 23.1% | 1.007 | 1.000 | +5.1%
+
+[C] Cambiar el múltiplo L (tasa 3%). Con L=-3 la comparación con -3 veces el índice significa otra cosa; lea solo arrastre y caída
+Caso | 1a: Lx supera L x índice | 1a: <1x | 1a: -90% | 10a: Lx supera L x índice | 10a: <1x | 10a: -90% | Pend. arrastre | R cuadrado | Rend. 40 años (Lx)
+L=2 | 9.0% | 45.7% | 0.0% | 0.0% | 45.6% | 17.5% | 1.006 | 1.000 | +6.7%
+L=3 | 15.2% | 48.3% | 0.2% | 0.0% | 49.7% | 43.9% | 1.013 | 1.000 | +1.6%
+L=-3 | 67.5% | 74.1% | 0.4% | 48.1% | 100.0% | 100.0% | 1.005 | 1.000 | -31.8%
+
+[D] Un tercio en el fondo 3x, el resto a la tasa corta (reajuste mensual) vs índice 1x
+Plazo | Rend. mediano 1x | Rend. mediano mezcla | Mezcla bajo 1x | Mezcla caída -90% | 3x caída -90%
+1 año(s) | 9.7% | 9.7% | 57.5% | 0.0% | 0.2%
+5 año(s) | 10.7% | 11.0% | 45.7% | 0.0% | 32.6%
+10 año(s) | 9.7% | 9.2% | 41.7% | 0.0% | 43.9%
+Rendimiento anual a 40 años: 1x 7.9%, mezcla 8.2%, 3x 1.6%
+
+[E] Mismo escenario, solo cambia la semilla (L=3, tasa 3%)
+Caso | 1a: Lx supera L x índice | 1a: <1x | 1a: -90% | 10a: Lx supera L x índice | 10a: <1x | 10a: -90% | Pend. arrastre | R cuadrado | Rend. 40 años (Lx)
+semilla 3 (años al 40%: 6) | 15.2% | 48.3% | 0.2% | 0.0% | 49.7% | 43.9% | 1.013 | 1.000 | +1.6%
+semilla 4 (años al 40%: 8) | 23.3% | 70.5% | 2.4% | 0.0% | 100.0% | 100.0% | 1.018 | 1.000 | -23.3%
+semilla 5 (años al 40%: 6) | 20.3% | 55.1% | 1.3% | 0.0% | 96.7% | 41.1% | 1.008 | 1.000 | +0.1%
+semilla 6 (años al 40%: 6) | 18.4% | 60.7% | 1.5% | 0.0% | 92.5% | 64.7% | 1.004 | 1.000 | -13.7%
+semilla 7 (años al 40%: 4) | 7.5% | 47.6% | 0.0% | 0.0% | 58.6% | 0.0% | 0.997 | 1.000 | +9.9%

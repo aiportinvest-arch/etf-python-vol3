@@ -1,0 +1,43 @@
+Setup: rebalancing annual, annual fee by sleeve [0.001, 0.001, 0.001, 0.0], trading cost 0.001, won 308 months (2001-01~2026-08), dollar 1111 months (1934-02~2026-08), bootstrap 2000 paths x 120 months, seed 20260923
+
+[synthetic] annual return by sleeve: US stocks (won) 6.7%, Korean stocks 8.0%, 10-yr bond 4.4%, deposit 3.0%
+
+Table 1. Model table rebuilt on synthetic won data (our run)
+model | return | MDD(won) | MDD(dollar) | used (deeper) | recovery(a) | recovery(b) | longest under water | worst 12m | 12m bottom 10%
+M1 Conservative | 4.9% | -5.0% | -13.0% | -13.0% | 29 mo | 10 mo | 28 mo | -4.3% | 0.4%
+M2 Moderately conservative | 5.6% | -9.6% | -22.0% | -22.0% | 33 mo | 14 mo | 32 mo | -7.0% | -1.3%
+M3 Balanced | 6.2% | -13.9% | -30.5% | -30.5% | 39 mo | 20 mo | 38 mo | -11.4% | -3.2%
+M4 Growth | 6.8% | -18.5% | -42.2% | -42.2% | 43 mo | 24 mo | 45 mo | -16.7% | -5.5%
+M5 All-equity | 7.4% | -25.6% | -59.1% | -59.1% | 36 mo | 22 mo | 65 mo | -25.0% | -9.8%
+B60 60/40 benchmark | 6.5% | -16.3% | -36.0% | -36.0% | 41 mo | 22 mo | 40 mo | -14.2% | -4.4%
+R0 Deposit | 3.0% | 0.0% | 0.0% | 0.0% | 0 mo | 0 mo | 0 mo | 2.4% | 2.5%
+
+Table 2. 10-year annualized 10/50/90%, two methods (our run)
+model | overlapping 120-month windows (count) | stationary bootstrap | 90%-10% width (windows / boot)
+M1 | 4.3% / 5.4% / 6.5% (189) | 3.4% / 4.9% / 6.4% | 2.2pp / 2.9pp
+M2 | 4.9% / 6.6% / 7.9% (189) | 3.4% / 5.6% / 7.9% | 3.0pp / 4.4pp
+M3 | 5.4% / 7.7% / 9.3% (189) | 3.3% / 6.2% / 9.5% | 3.9pp / 6.2pp
+M4 | 5.9% / 8.7% / 10.8% (189) | 2.7% / 6.7% / 11.3% | 5.0pp / 8.6pp
+M5 | 6.5% / 10.1% / 12.9% (189) | 1.4% / 7.2% / 13.9% | 6.4pp / 12.4pp
+B60 | 5.7% / 8.1% / 10.0% (189) | 3.0% / 6.5% / 10.4% | 4.4pp / 7.4pp
+R0 | 2.9% / 2.9% / 2.9% (189) | 2.8% / 3.0% / 3.1% | 0.0pp / 0.3pp
+
+Table 3. Order check: does risk deepen with the stock share?
+MDD (won): -5.0% -9.6% -13.9% -18.5% -25.6%  -> monotone down
+MDD (dollar): -13.0% -22.0% -30.5% -42.2% -59.1%  -> monotone down
+worst 12m: -4.3% -7.0% -11.4% -16.7% -25.0%  -> monotone down
+12m bottom 10%: 0.4% -1.3% -3.2% -5.5% -9.8%  -> monotone down
+10-yr 10% (win): 4.3% 4.9% 5.4% 5.9% 6.5%  -> monotone up
+10-yr 50% (win): 5.4% 6.6% 7.7% 8.7% 10.1%  -> monotone up
+
+Table 4. Arithmetic among site values ([site value] as input)
+M1: won -9.4% · dollar -14.1% -> used -14.1% (dollar long run), dollar/won 1.50, 10-yr width 2.7pp, worst12 -7.8% vs won MDD -9.4% (gap +1.6pp)
+M2: won -11.1% · dollar -17.5% -> used -17.5% (dollar long run), dollar/won 1.58, 10-yr width 1.9pp, worst12 -10.0% vs won MDD -11.1% (gap +1.1pp)
+M3: won -12.9% · dollar -25.4% -> used -25.4% (dollar long run), dollar/won 1.97, 10-yr width 1.7pp, worst12 -12.4% vs won MDD -12.9% (gap +0.5pp)
+M4: won -19.5% · dollar -35.8% -> used -35.8% (dollar long run), dollar/won 1.84, 10-yr width 2.8pp, worst12 -17.1% vs won MDD -19.5% (gap +2.4pp)
+M5: won -33.5% · dollar -51.0% -> used -51.0% (dollar long run), dollar/won 1.52, 10-yr width 5.8pp, worst12 -32.0% vs won MDD -33.5% (gap +1.5pp)
+10-year 10% values: 4.2 5.8 7.1 7.6 7.5 (M5 7.5 < M4 7.6: at the low end all-equity is below growth)
+12-month bottom 10%: 1.4 1.7 0.6 -2.1 -4.8 (M2 1.7 > M1 1.4: the first two are in reverse order)
+Goal screen: start KRW 100M + KRW 1M a month x 120 months = KRW 220M (screen: KRW 220M)
+Statement: KRW 100M x worst 12 months -10.0% = 90M / screen end 89.98M (loss -10.02M = -10.02%)
+M2 weights sum 1.00, stocks 0.35 · M5 stocks 1.00

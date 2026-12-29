@@ -1,0 +1,44 @@
+Sens. 1. Rebalanceo (datos sintéticos en wones, semilla 20260923)
+método | M1 caída, peor12 | M2 caída, peor12 | M3 caída, peor12 | M4 caída, peor12 | M5 caída, peor12
+annual | -5.0% -4.3% | -9.6% -7.0% | -13.9% -11.4% | -18.5% -16.7% | -25.6% -25.0%
+monthly | -4.8% -4.3% | -9.2% -7.4% | -13.5% -12.0% | -18.2% -17.4% | -25.7% -25.7%
+none | -8.6% -8.6% | -14.7% -14.7% | -18.9% -18.9% | -22.8% -22.8% | -27.5% -27.5%
+
+Sens. 2. Misma regla, otros 25 años: 10 juegos sintéticos en wones
+semilla | M1 caída | M3 caída | M5 caída | M5 peor12 | M3 10 años 50% (vent.) | columnas fuera de orden
+1 | -7.5% | -24.8% | -58.7% | -29.7% | 3.5% | 10 años 10%
+2 | -9.5% | -23.1% | -40.9% | -26.9% | 7.0% | ninguna
+3 | -5.4% | -16.8% | -41.6% | -31.4% | 6.6% | 10 años 10%
+4 | -7.3% | -12.8% | -34.0% | -30.7% | 10.6% | ninguna
+5 | -4.8% | -18.0% | -39.3% | -27.1% | 8.2% | 10 años 10%
+6 | -4.3% | -10.6% | -27.0% | -20.9% | 7.6% | 10 años 10%
+7 | -5.6% | -18.1% | -40.1% | -37.5% | 9.8% | ninguna
+8 | -6.8% | -15.9% | -38.4% | -27.1% | 5.5% | 10 años 10%
+9 | -3.5% | -10.2% | -29.3% | -29.3% | 7.9% | ninguna
+10 | -5.2% | -13.0% | -25.4% | -24.9% | 5.8% | ninguna
+
+Sens. 3. Largo de muestra: caída de M3 y M5 en los últimos T meses de los mismos datos en dólares (rebalanceo en diciembre, mes inicial enero)
+últimos 120 m | M3 -19.4% | M5 -34.5%
+últimos 308 m | M3 -20.4% | M5 -51.2%
+últimos 600 m | M3 -21.4% | M5 -51.2%
+últimos 1111 m | M3 -31.2% | M5 -59.1%
+
+Sens. 4. Método de cuantil: 10% más bajo a 12 meses (sintéticos)
+modelo | lineal | rango cercano | valor inferior | ventanas
+M1 | 0.43% | 0.41% | 0.41% | 297
+M2 | -1.33% | -1.41% | -1.41% | 297
+M3 | -3.19% | -3.22% | -3.22% | 297
+M4 | -5.52% | -5.73% | -5.73% | 297
+M5 | -9.78% | -9.84% | -9.84% | 297
+
+Sens. 5. Bloque medio del bootstrap: M3, M5 a 10 años 10/50/90%
+bloque 1 m | M3 3.4%/6.2%/9.0% | M5 1.7%/7.3%/13.1%
+bloque 6 m | M3 3.1%/6.2%/9.6% | M5 1.0%/7.3%/14.1%
+bloque 12 m | M3 3.3%/6.2%/9.5% | M5 1.4%/7.2%/13.9%
+bloque 24 m | M3 3.4%/6.1%/9.5% | M5 1.7%/7.2%/13.9%
+bloque 60 m | M3 3.3%/6.3%/9.3% | M5 1.5%/7.6%/13.2%
+
+Sens. 6. Número de trayectorias: oscilación del 10% de M5 a 10 años (5 semillas)
+200 trayect. | 1.79% 1.39% 0.59% 1.43% 1.25% | amplitud 1.21pp
+2000 trayect. | 1.30% 1.39% 1.07% 1.47% 1.55% | amplitud 0.49pp
+10000 trayect. | 1.45% 1.23% 1.33% 1.29% 1.38% | amplitud 0.22pp

@@ -1,0 +1,40 @@
+Settings: fee 0.1%/yr, flat curve (one yield for all maturities), cut-scenario end yields [3.5, 4.5, 5.0]
+
+[Table 1] Yield moves 1%p in a month | maturity | 2%->3% | 3%->2% | gain when falling / loss when rising
+  3y | -2.6% | +3.1% | 1.17x
+  10y | -8.4% | +9.2% | 1.10x
+  30y | -19.5% | +22.7% | 1.16x
+
+[Table 2] Duration approximation vs formula (30y, start 3%, no fee) | yield change | formula | approx(-D x dy + c/12) | approx error
+  Modified duration D = 19.69 years (at 3%), 3y 2.85, 10y 8.58
+  -2.00%p | +51.85% | +39.63% | +12.22%p
+  -1.00%p | +22.68% | +19.94% | +2.74%p
+  -0.25%p | +5.33% | +5.17% | +0.15%p
+  +0.25%p | -4.51% | -4.67% | +0.16%p
+  +1.00%p | -17.11% | -19.44% | +2.33%p
+  +2.00%p | -30.62% | -39.13% | +8.51%p
+
+[Table 3] Yield goes from 0.7% to 4.5% over 2 years (95 months) | maturity | cumulative after 4 yrs | max drawdown meanwhile | start value regained (within 80 months)
+  3y | -0.5% | -5.6% | month 50
+  10y | -20.5% | -24.6% | no
+  30y | -50.4% | -53.0% | no
+  Cash | +10.9% | 0.0% | never below
+
+[Table 4] 12 months after the first cut (start 4.5%, straight path) | end yield | 3y | 10y | 30y | 10y-3y | cash
+  4.5% -> 3.5% | +6.9% | +12.8% | +23.6% | +5.9%p | +4.0%
+  4.5% -> 4.5% | +4.5% | +4.5% | +4.5% | +0.0%p | +4.5%
+  4.5% -> 5.0% | +3.3% | +0.7% | -3.2% | -2.6%p | +4.7%
+
+[Table 5] Event rule (original cycles_us), hand path | event | dates
+  Hand path 2017-01 to 2026-07, 115 months
+  Cuts:  2019-09, 2021-09, 2025-07
+  Hikes: 2018-04, 2022-11, 2024-11
+  Days in 24 months: 2019-01-31 to 2021-01-31 = 731 days, 2021-01-31 to 2023-01-31 = 730 days (rule: more than 730)
+
+[Table 6] Stocks and 10y bond (synthetic, seed 8, years 15-34 of 60 are high inflation) | value
+  Full-period monthly correlation | +0.13
+  Share with positive 36-month rolling correlation | 41.0%
+  of which high / low inflation periods | 93.3% / 12.8%
+  Worst 10% stock months: stock mean | -6.55%, bond mean -0.49%
+  Years with both negative | 8/60 (year no. 9, 17, 19, 25, 26, 28, 30, 34)
+  Share of 20 high-inflation years / other 40 years | 35.0% / 2.5%

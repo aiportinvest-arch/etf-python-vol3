@@ -1,0 +1,44 @@
+Sens. 1. Rebalancing (synthetic won data, seed 20260923)
+method | M1 MDD, worst12 | M2 MDD, worst12 | M3 MDD, worst12 | M4 MDD, worst12 | M5 MDD, worst12
+annual | -5.0% -4.3% | -9.6% -7.0% | -13.9% -11.4% | -18.5% -16.7% | -25.6% -25.0%
+monthly | -4.8% -4.3% | -9.2% -7.4% | -13.5% -12.0% | -18.2% -17.4% | -25.7% -25.7%
+none | -8.6% -8.6% | -14.7% -14.7% | -18.9% -18.9% | -22.8% -22.8% | -27.5% -27.5%
+
+Sens. 2. Same rule, other 25 years: 10 synthetic won data sets
+seed | M1 MDD | M3 MDD | M5 MDD | M5 worst12 | M3 10-yr 50% (win) | columns out of order
+1 | -7.5% | -24.8% | -58.7% | -29.7% | 3.5% | 10-yr 10%
+2 | -9.5% | -23.1% | -40.9% | -26.9% | 7.0% | none
+3 | -5.4% | -16.8% | -41.6% | -31.4% | 6.6% | 10-yr 10%
+4 | -7.3% | -12.8% | -34.0% | -30.7% | 10.6% | none
+5 | -4.8% | -18.0% | -39.3% | -27.1% | 8.2% | 10-yr 10%
+6 | -4.3% | -10.6% | -27.0% | -20.9% | 7.6% | 10-yr 10%
+7 | -5.6% | -18.1% | -40.1% | -37.5% | 9.8% | none
+8 | -6.8% | -15.9% | -38.4% | -27.1% | 5.5% | 10-yr 10%
+9 | -3.5% | -10.2% | -29.3% | -29.3% | 7.9% | none
+10 | -5.2% | -13.0% | -25.4% | -24.9% | 5.8% | none
+
+Sens. 3. Sample length: M3, M5 MDD on the last T months of the same dollar data (December rebalancing, start month set to January)
+last 120 mo | M3 -19.4% | M5 -34.5%
+last 308 mo | M3 -20.4% | M5 -51.2%
+last 600 mo | M3 -21.4% | M5 -51.2%
+last 1111 mo | M3 -31.2% | M5 -59.1%
+
+Sens. 4. Quantile method: 12-month bottom 10% (synthetic won data)
+model | linear | nearest rank | lower value | windows
+M1 | 0.43% | 0.41% | 0.41% | 297
+M2 | -1.33% | -1.41% | -1.41% | 297
+M3 | -3.19% | -3.22% | -3.22% | 297
+M4 | -5.52% | -5.73% | -5.73% | 297
+M5 | -9.78% | -9.84% | -9.84% | 297
+
+Sens. 5. Bootstrap mean block: M3, M5 10-year annualized 10/50/90%
+block 1 mo | M3 3.4%/6.2%/9.0% | M5 1.7%/7.3%/13.1%
+block 6 mo | M3 3.1%/6.2%/9.6% | M5 1.0%/7.3%/14.1%
+block 12 mo | M3 3.3%/6.2%/9.5% | M5 1.4%/7.2%/13.9%
+block 24 mo | M3 3.4%/6.1%/9.5% | M5 1.7%/7.2%/13.9%
+block 60 mo | M3 3.3%/6.3%/9.3% | M5 1.5%/7.6%/13.2%
+
+Sens. 6. Number of paths: swing of the M5 10-year 10% value (5 seeds)
+200 paths | 1.79% 1.39% 0.59% 1.43% 1.25% | range 1.21pp
+2000 paths | 1.30% 1.39% 1.07% 1.47% 1.55% | range 0.49pp
+10000 paths | 1.45% 1.23% 1.33% 1.29% 1.38% | range 0.22pp

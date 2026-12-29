@@ -1,0 +1,33 @@
+[Sensitivity 1] 12 months after the first cut, end yields 0.5%p apart (flat curve, start 4.5%) | end yield | 3y | 10y | 10y-3y
+  3.0% | +8.11% | +17.32% | +9.21%p
+  3.5% | +6.88% | +12.77% | +5.89%p
+  4.0% | +5.67% | +8.50% | +2.83%p
+  4.5% | +4.49% | +4.49% | +0.00%p
+  5.0% | +3.33% | +0.72% | -2.62%p
+
+[Sensitivity 2] Curve shape: how much must yields fall in 12 months for 10y to beat 3y (parallel shift)
+  3y yield | 10y yield | 10y-3y gap | break-even shift
+  5.0% | 4.3% | -0.7%p | -0.13%p
+  4.8% | 4.5% | -0.3%p | -0.06%p
+  4.5% | 4.5% | +0.0%p | -0.00%p
+  4.2% | 4.7% | +0.5%p | +0.10%p
+  4.0% | 5.0% | +1.0%p | +0.20%p
+
+[Sensitivity 3] Speed of the 0.7% to 4.5% rise | rise period | 10y max DD | 10y recovery | 30y max DD | 30y recovery (within 96 months)
+  6 months | -27.6% | no | -55.4% | no
+  12 months | -26.6% | no | -54.4% | no
+  24 months | -24.6% | no | -53.0% | no
+  48 months | -20.7% | no | -50.4% | no
+
+[Sensitivity 4] Yield level and convexity (30y, +/-1%p in a month) | start | +1%p | -1%p | gain/loss
+  2% | -19.5% | +26.0% | 1.33x
+  3% | -17.1% | +22.7% | 1.32x
+  5% | -13.4% | +17.8% | 1.32x
+  8% | -9.7% | +13.1% | 1.36x
+
+[Sensitivity 5] Seed (synthetic stock-bond data) | seed | share positive rolling corr | both negative (high infl.) | both negative (other)
+  8 | 41.0% | 35.0% | 2.5%
+  9 | 38.7% | 20.0% | 0.0%
+  10 | 36.8% | 15.0% | 0.0%
+  11 | 37.4% | 5.0% | 0.0%
+  12 | 39.9% | 25.0% | 0.0%

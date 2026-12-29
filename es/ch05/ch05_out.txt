@@ -1,0 +1,32 @@
+Rendimientos sintéticos en wones, 540 meses (semilla 5): media 0.63%/mes,
+volatilidad 16.1%/año
+KRW 500,000 al mes, total en 20 años KRW 120,000,000, 301 meses de inicio
+
+[Tabla 1] Múltiplo a 20 años (valor/aportado), 301 inicios
+Envase         Mediana  vs B  10% inf 10% sup  Gana a B
+Antes de imp.     2.33  +0.23   1.66    3.26     100%
+A EE. UU.         2.05  -0.06   1.53    2.74       0%
+B Corea           2.11  +0.00   1.55    2.86     base
+C ISA             2.14  +0.03   1.55    2.93      91%
+D Pensión         2.40  +0.29   1.71    3.33     100%
+
+[Tabla 2] Un cambio cada vez (B Corea, mediana)
+  Comisión 0.05%                   2.12  +0.01
+  Comisión 0.20%                   2.08  -0.02
+  Comisión 0.30%                   2.06  -0.05
+  Comisión 0.50%                   2.01  -0.09
+  Vender todo junto (agregada)     1.91  -0.20
+  Con prima (media abs. 0.38%)     2.10  -0.01
+  Comprar y vender a +0.5% prima   2.11  -0.00
+
+[Tabla 3] D con crédito de pensión del 16.5%: 2.46 (base 2.40)
+
+[Tabla 4] Primera ventana (1981-05): impuestos finales y
+devoluciones, millones de KRW
+  Valor antes de impuestos 199.02
+  A imp. al vender 7.97  -> neto 184.30
+  B imp. al vender 5.96  -> neto 186.13
+  C ISA 9.9% + excedente 7.03  -> neto 185.23
+    (en ISA 173.03, excedente 19.23)
+  D pensión 5.5% + excedente 11.18,
+    devuelto 15.84  -> neto 204.69

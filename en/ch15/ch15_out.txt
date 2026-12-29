@@ -1,0 +1,88 @@
+[1] How the screen numbers fit together (site values only)
+  crisis gain/loss (on KRW 100M) / 100M  vs  number table 'Period gain/loss'
+   M1  +2.09→ +2.1 same | -2.41→ -2.4 same | -7.66→ -7.7 same
+   M2  -3.51→ -3.5 same | -5.16→ -5.2 same |-10.02→-10.0 same
+   M3  -8.98→ -9.0 same | -7.90→ -7.9 same |-12.38→-12.4 same
+   M4 -15.93→-15.9 same |-11.78→-11.8 same |-13.92→-13.9 same
+   M5 -27.03→-27.0 same |-17.53→-17.5 same |-16.48→-16.5 same
+  15 of 15 cells agree after rounding
+  result 10/50/90 vs 3D table 10-year row: 5 of 5 models identical
+  money put in = 100M + 1.0% x 120 months = KRW 220.0M (same as the goal screen, KRW 220M)
+  r solved back from screen amounts, 'growth at r a year' (brackets: model table)
+   model   10%          50%          90%       50% / put in
+   M1   4.1( 4.2)   5.8( 6.2)   7.4( 6.9)    1.53x
+   M2   5.0( 5.8)   7.0( 7.0)   8.9( 7.7)    1.67x
+   M3   5.5( 7.1)   8.1( 7.8)  10.8( 8.8)    1.82x
+   M4   5.7( 7.6)   9.2( 8.8)  13.1(10.4)    1.97x
+   M5   5.4( 7.5)  10.9(10.0)  16.7(13.3)    2.23x
+   60/40 50% KRW 417.9M -> 8.7% a year (model table 60/40: 8.4%)
+
+[2] Synthetic monthly won returns 2001-01~2026-08 (308 months, seed 20260923)
+  US stocks (won)  annual   7.7%  volatility  13.4%
+  Korean stocks    annual   8.0%  volatility  19.2%
+  10-yr govt bond  annual   4.7%  volatility   4.6%
+  Deposit          annual   2.8%  volatility   0.2%
+  crisis windows: 2008 crisis 2007-11~2009-02, 2020 COVID 2020-01~2020-03, 2022 rate rise 2022-01~2022-12
+  On KRW 100M, our run (synthetic). Cell: gain/loss (KRW 10k), max drop %, recovery mo
+        2008 crisis         2020 COVID         2022 rate rise     | site (KRW 10k)
+   M1    +242  -0.6   1 |   -167  -3.3   3 |   -762  -7.6  33 | +209/-241/-766
+   M2    -285  -2.8   1 |   -355  -5.9   4 |   -941  -9.4  32 | -351/-516/-1002
+   M3    -794  -7.9  25 |   -543  -8.5   4 |  -1120 -11.2  32 | -898/-790/-1238
+   M4   -1485 -14.8  34 |   -788 -11.8  15 |  -1217 -12.2  31 | -1593/-1178/-1392
+   M5   -2541 -25.4  41 |  -1170 -16.7  15 |  -1361 -13.6  31 | -2703/-1753/-1648
+   B60  -1158 -11.6  31 |   -668 -10.1  15 |  -1169 -11.7  32 | 
+
+[3] Range after 10 yr: stationary bootstrap, mean block 12 mo, 2000 paths, addition 1% a month
+  money put in KRW 220.0M
+  model (KRW)         10%         50%         90%   below put in
+   M1             280.2M      322.7M      375.2M     0.0%
+   └ site         296.6M      337.2M      377.5M     0.0%
+   M2             281.5M      342.2M      427.5M     0.1%
+   └ site         316.8M      367.9M      424.7M     0.0%
+   M3             277.6M      362.2M      487.7M     0.4%
+   └ site         329.3M      399.7M      487.0M     0.0%
+   M4             267.8M      380.5M      563.2M     2.0%
+   └ site         333.4M      434.0M      576.3M     0.0%
+   M5             246.4M      403.7M      703.1M     5.6%
+   └ site         327.5M      489.8M      754.3M     1.0%
+   B60            273.1M      372.0M      526.1M     1.1%
+   M5:trend       259.6M      378.8M      634.4M     2.1%
+  site 60/40(50%): KRW 417.9M
+
+[4] Overlay: following the signal (our run, one synthetic history)
+        2008 (KRW 10k)  2020 (KRW 10k)  2022 (KRW 10k) | CE(γ=2.35) gap
+   M1    +242→  +705 |  -167→  -171 |  -762→  -570 | -0.13%p
+   M2    -285→  +548 |  -355→  -361 |  -941→  -600 | -0.13%p
+   M3    -794→  +396 |  -543→  -552 | -1120→  -630 | -0.07%p
+   M4   -1485→  +120 |  -788→  -801 | -1217→  -534 | +0.11%p
+   M5   -2541→  -287 | -1170→ -1188 | -1361→  -390 | +0.68%p
+  site values M5: 2008 −2,703→−552, 2020 −1,753→−643,
+                  2022 −1,648→−1,365 (KRW 10k), CE gap −0.16%
+  Top two by certainty equivalent (fixed weights, synthetic history):
+   γ 0.66  1st M5  2nd M4  gap 0.78pp
+   γ 2.35  1st M4  2nd M5  gap 0.11pp
+   γ 8     1st M2  2nd M3  gap 0.09pp
+  site reference line: γ 0.66 → models 5·4, γ 2.35 → models 5·4, γ 8 → models 3·2
+
+[5] The 'Why this range' sentence
+    (rule built from the site max drops, checked word for word against the screen)
+  dip −10% → range 1~1 | same wording
+    Published model closest to your answers: Model 1
+    Dip question → up to model 1 — the US long-run calculation (1934–) shows a max
+    drop of −17.5%, deeper than the −10% you chose, so model 2 and above are left
+    out (the deeper of the two is used)
+  dip −20% → range 1~2 | no capture (not verified)
+    Range closest to your answers: Models 1–2
+    Dip question → up to model 2 — the US long-run calculation (1934–) shows a max
+    drop of −25.4%, deeper than the −20% you chose, so model 3 and above are left
+    out (the deeper of the two is used)
+  dip −35% → range 2~3 | same wording
+    Range closest to your answers: Models 2–3
+    Dip question → up to model 3 — the US long-run calculation (1934–) shows a max
+    drop of −35.8%, deeper than the −35% you chose, so model 4 and above are left
+    out (the deeper of the two is used)
+  dip −50% → range 3~4 | same wording
+    Range closest to your answers: Models 3–4
+    Dip question → up to model 4 — the US long-run calculation (1934–) shows a max
+    drop of −51.0%, deeper than the −50% you chose, so model 5 and above are left
+    out (the deeper of the two is used)

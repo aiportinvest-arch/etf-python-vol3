@@ -1,0 +1,32 @@
+[A] Change the short rate (L=3, seed 3)
+Setting | 1y: Lx beat L x index | 1y: <1x | 1y: -90% | 10y: Lx beat L x index | 10y: <1x | 10y: -90% | Drag slope | R-squared | 40y return (Lx)
+rate 0% | 32.3% | 42.5% | 0.2% | 0.0% | 44.7% | 43.1% | 1.012 | 1.000 | +7.9%
+rate 3% | 15.2% | 48.3% | 0.2% | 0.0% | 49.7% | 43.9% | 1.013 | 1.000 | +1.6%
+rate 5% | 10.0% | 52.8% | 1.5% | 0.0% | 51.9% | 44.2% | 1.013 | 1.000 | -2.4%
+
+[B] Remove 40% from the volatility list (same seed)
+Setting | 1y: Lx beat L x index | 1y: <1x | 1y: -90% | 10y: Lx beat L x index | 10y: <1x | 10y: -90% | Drag slope | R-squared | 40y return (Lx)
+with 40% | 15.2% | 48.3% | 0.2% | 0.0% | 49.7% | 43.9% | 1.013 | 1.000 | +1.6%
+(years drawn from the list without 40%: 10%: 10, 12%: 10, 14%: 6, 18%: 9, 26%: 5)
+without 40% | 17.9% | 50.9% | 0.0% | 0.0% | 48.9% | 23.1% | 1.007 | 1.000 | +5.1%
+
+[C] Change the multiple L (rate 3%). For L=-3 the comparison with -3 times the index means something else, so read only drag and drawdown
+Setting | 1y: Lx beat L x index | 1y: <1x | 1y: -90% | 10y: Lx beat L x index | 10y: <1x | 10y: -90% | Drag slope | R-squared | 40y return (Lx)
+L=2 | 9.0% | 45.7% | 0.0% | 0.0% | 45.6% | 17.5% | 1.006 | 1.000 | +6.7%
+L=3 | 15.2% | 48.3% | 0.2% | 0.0% | 49.7% | 43.9% | 1.013 | 1.000 | +1.6%
+L=-3 | 67.5% | 74.1% | 0.4% | 48.1% | 100.0% | 100.0% | 1.005 | 1.000 | -31.8%
+
+[D] One third in the 3x fund, the rest at the short rate (reset monthly) vs index 1x
+Holding | 1x median return | Mix median return | Mix behind 1x | Mix -90% drawdown | 3x -90% drawdown
+1 yr | 9.7% | 9.7% | 57.5% | 0.0% | 0.2%
+5 yr | 10.7% | 11.0% | 45.7% | 0.0% | 32.6%
+10 yr | 9.7% | 9.2% | 41.7% | 0.0% | 43.9%
+40-year annual return: 1x 7.9%, mix 8.2%, 3x 1.6%
+
+[E] Same setting, only the seed changes (L=3, rate 3%)
+Setting | 1y: Lx beat L x index | 1y: <1x | 1y: -90% | 10y: Lx beat L x index | 10y: <1x | 10y: -90% | Drag slope | R-squared | 40y return (Lx)
+seed 3 (years at 40%: 6) | 15.2% | 48.3% | 0.2% | 0.0% | 49.7% | 43.9% | 1.013 | 1.000 | +1.6%
+seed 4 (years at 40%: 8) | 23.3% | 70.5% | 2.4% | 0.0% | 100.0% | 100.0% | 1.018 | 1.000 | -23.3%
+seed 5 (years at 40%: 6) | 20.3% | 55.1% | 1.3% | 0.0% | 96.7% | 41.1% | 1.008 | 1.000 | +0.1%
+seed 6 (years at 40%: 6) | 18.4% | 60.7% | 1.5% | 0.0% | 92.5% | 64.7% | 1.004 | 1.000 | -13.7%
+seed 7 (years at 40%: 4) | 7.5% | 47.6% | 0.0% | 0.0% | 58.6% | 0.0% | 0.997 | 1.000 | +9.9%

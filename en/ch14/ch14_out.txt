@@ -1,0 +1,69 @@
+Setup: heads +KRW 30M, stake KRW 100M, wealth = stake x 1, 50/50, CRRA utility
+
+Table 1. Indifference gamma (taking the gamble = not playing)
+tails -10M: γ* = 6.3265 (rounded 6.33, truncated 6.32)
+tails -15M: γ* = 3.2982 (rounded 3.30, truncated 3.29)
+tails -20M: γ* = 1.6685 (rounded 1.67, truncated 1.66)
+tails -25M: γ* = 0.6648 (rounded 0.66, truncated 0.66)
+
+Table 2. Gamma interval by choice: our solution vs screen
+ None | ours: γ > 6.33         | screen: γ > 6.33
+ -10M | ours: γ 3.30 ~ 6.33    | screen: γ 3.30 ~ 6.33
+ -15M | ours: γ 1.67 ~ 3.30    | screen: γ 1.67 ~ 3.30
+ -20M | ours: γ 0.66 ~ 1.67    | screen: γ 0.66 ~ 1.67
+ -25M | ours: γ ≤ 0.66         | screen: γ ≤ 0.66
+
+Table 3. Representative gamma per choice (middle ones: geometric mean of the bounds) and the ch. 12 grid
+ None | gamma 8.000 (value on screen (no upper bound)) | nearest grid point 8 | gap +0.000
+ -10M | gamma 4.568 (sqrt(low x high)) | nearest grid point 4.57 | gap -0.002
+ -15M | gamma 2.346 (sqrt(low x high)) | nearest grid point 2.35 | gap -0.004
+ -20M | gamma 1.053 (sqrt(low x high)) | nearest grid point 1.05 | gap +0.003
+ -25M | gamma 0.660 (value on screen (no lower bound)) | nearest grid point 0.66 | gap +0.000
+
+Table 4. CE of the five gambles (KRW million) at each representative gamma: + up to own choice, - after
+choice \ gamble | -10M | -15M | -20M | -25M
+ None (γ 8.00) | -1.67 | -6.82 | -12.09 | -17.44
+ -10M (γ 4.57) | +2.23 | -2.36 | -7.18 | -12.21
+ -15M (γ 2.35) | +5.76 | +2.02 | -1.92 | -6.05
+ -20M (γ 1.05) | +8.07 | +4.99 | +1.82 | -1.46
+ -25M (γ 0.66) | +8.79 | +5.93 | +3.01 | +0.02
+
+Table 5. Dip -> range: our rule vs screen
+Max drop used (deeper one): model 1 -14.1%, model 2 -17.5%, model 3 -25.4%, model 4 -35.8%, model 5 -51.0%
+Dip -10% (100M -> 90M) | ours: Model 1 | screen: Model 1 | same
+    Dip -> up to model 1: US long run (1934-) max drop -17.5% is deeper than your -10%, so model 2+ is out
+Dip -20% (100M -> 80M) | ours: Models 1–2 | screen: - | no capture (not verified)
+    Dip -> up to model 2: US long run (1934-) max drop -25.4% is deeper than your -20%, so model 3+ is out
+Dip -35% (100M -> 65M) | ours: Models 2–3 | screen: Models 2–3 | same
+    Dip -> up to model 3: US long run (1934-) max drop -35.8% is deeper than your -35%, so model 4+ is out
+Dip -50% (100M -> 50M) | ours: Models 3–4 | screen: Models 3–4 | same
+    Dip -> up to model 4: US long run (1934-) max drop -51.0% is deeper than your -50%, so model 5+ is out
+
+Table 6. Where the range changes as the dip deepens by 1pp
+from dip -5%: Model 1
+from dip -18%: Models 1–2
+from dip -26%: Models 2–3
+from dip -36%: Models 3–4
+from dip -51%: Models 4–5
+
+Table 7. Reference line: top two certainty equivalents on the synthetic won returns of ch. 13 (our run)
+γ 0.5   | 1st model 5 (7.84%) 2nd model 4 (7.00%) gap 0.84pp
+γ 0.66  | 1st model 5 (7.68%) 2nd model 4 (6.92%) gap 0.76pp | screen: 1st model 5, 2nd model 4
+γ 1.05  | 1st model 5 (7.31%) 2nd model 4 (6.75%) gap 0.56pp
+γ 2.35  | 1st model 4 (6.15%) 2nd model 5 (6.06%) gap 0.10pp | screen: 1st model 5, 2nd model 4
+γ 4.57  | 1st model 3 (5.39%) 2nd model 2 (5.16%) gap 0.23pp
+γ 8     | 1st model 2 (4.73%) 2nd model 3 (4.56%) gap 0.16pp | screen: 1st model 3, 2nd model 2
+γ 10    | 1st model 2 (4.48%) 2nd model 1 (4.38%) gap 0.09pp
+
+Table 8. Stock-sleeve-only loss estimated from the Q5 chart lows vs the screen's crisis-window results (number table)
+2020 COVID | estimate: M1 -3.3% M2 -5.8% M3 -8.3% M4 -11.6% M5 -16.6%
+             | screen: M1 -2.4% M2 -5.2% M3 -7.9% M4 -11.8% M5 -17.5%
+2022 rate shock | estimate: M1 -2.5% M2 -4.6% M3 -6.7% M4 -9.3% M5 -13.4%
+             | screen: M1 -7.7% M2 -10.0% M3 -12.4% M4 -13.9% M5 -16.5%
+
+Table 9. Conflicts between Q6 (-20% in a year) and the dip answer (our hypothesis, not a site rule)
+Dip \ Q6 | Sell all | Sell some | Hold | Buy more
+-10% | - | - | - | -
+-20% | conflict | - | - | -
+-35% | conflict | conflict | - | -
+-50% | conflict | conflict | - | -

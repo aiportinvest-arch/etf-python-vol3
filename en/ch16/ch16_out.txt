@@ -1,0 +1,74 @@
+[1] Statement and withdrawal-table numbers (site values only)
+  statement: 100M x (1 -10.0%) = KRW 90.0M
+             screen end 89.98M, loss -10.02M → loss rate -10.02%
+  same statement by model (worst 12 months x 100M):
+   M1 92.2M, M2 90.0M, M3 87.6M, M4 82.9M, M5 68.0M
+  withdrawal table by hand: run the 10-year median balance 20 years at r a year
+  (model table 50%), taking the same amount each year (median path grows evenly)
+   model rate   10y balance  per year  30y by hand   site median  ratio
+   M1 4%       337.2M     13.5M       616.0M        538.4M  1.14
+   M2 3%       367.9M     11.0M       971.2M        948.8M  1.02
+   M2 4%       367.9M     14.7M       820.4M        793.6M  1.03
+   M2 5%       367.9M     18.4M       669.5M        637.5M  1.05
+   M3 4%       399.7M     16.0M     1,079.6M      1,128.8M  0.96
+   M4 4%       434.0M     17.4M     1,476.1M      1,579.0M  0.93
+   M5 4%       489.8M     19.6M     2,173.0M      2,482.7M  0.88
+
+[2] Withdrawal simulation (synthetic data, 1000 paths)
+    add 1% for 10 years → then withdraw a fixed amount yearly → at year 30
+  model 2      run out     bottom 10% left    median 50%   (KRW)
+   3% a year      0.0%           429.3M         702.9M
+   └ site         0.0%           671.0M         948.8M
+   4% a year      0.0%           327.3M         574.4M
+   └ site         0.0%           540.5M         793.6M
+   5% a year      0.1%           218.8M         443.5M
+   └ site         0.0%           410.1M         637.5M
+  4% a year    run out     bottom 10% left    median 50%
+   M1             0.0%           293.8M         434.2M
+   └ site         0.0%           382.0M         538.4M
+   M2             0.0%           327.3M         574.4M
+   └ site         0.0%           540.5M         793.6M
+   M3             0.0%           348.3M         718.3M
+   └ site         0.0%           697.0M       1,128.8M
+   M4             0.0%           334.0M         861.6M
+   └ site         0.0%           816.3M       1,579.0M
+   M5             0.6%           275.2M       1,074.7M
+   └ site         0.1%           903.9M       2,482.7M
+
+[3] Common range of two people (dip question, 4×4)
+  (left: screen rule 'lower of the two at both ends' | right: overlap only)
+  me \ other       -10%  -20%  -35%  -50%  |  -10%  -20%  -35%  -50%
+   -10% (1~1)        1     1     1     1  |     1     1  none  none
+   -20% (1~2)        1   1~2   1~2   1~2  |     1   1~2     2  none
+   -35% (2~3)        1   1~2   2~3   2~3  |  none     2   2~3     3
+   -50% (3~4)        1   1~2   2~3   3~4  |  none  none     3   3~4
+  captured screen: my cells 2~3 are filled, the other person is still empty
+
+[4] 3D grid interpolation (site 3D table multiples, 100M = 1x)
+  model 2 median (50%) cells:
+   0y 1.000, 5y 2.118, 10y 3.679, 20y 8.949, 30y 19.274, 40y 39.506
+  horizon  linear (screen method)  log-linear       gap
+    3y     1.671x     167.1M     1.569x     156.9M    +6.5%
+    7y     2.742x     274.2M     2.641x     264.1M    +3.8%
+   15y     6.314x     631.4M     5.738x     573.8M   +10.0%
+   25y    14.111x   1,411.2M    13.133x   1,313.3M    +7.4%
+   35y    29.390x   2,939.0M    27.594x   2,759.4M    +6.5%
+  yearly growth between cells (median, amounts incl. additions, %):
+        5→10y    10→20y   20→30y   30→40y
+   M1     10.7      8.3      7.0      6.4
+   M2     11.7      9.3      8.0      7.4
+   M3     12.6     10.2      8.9      8.5
+   M4     13.4     11.1      9.9      9.6
+   M5     14.7     12.5     11.3     11.1
+  90% / 10% in the 40-year cell:
+   M1 1.62x, M2 1.82x, M3 2.26x, M4 3.21x, M5 6.11x
+
+[5] Won screen vs U.S. Edition (model 2, 10 years, addition 1%)
+   10%: won 3.168x   U.S. 2.988x   gap -5.7%
+   50%: won 3.679x   U.S. 3.619x   gap -1.6%
+   90%: won 4.247x   U.S. 4.360x   gap +2.7%
+   60/40 median: won 4.179x   U.S. 4.049x
+   U.S. Edition crisis gain/loss (on $100,000):
+   Dot-com 2000–02 +660, 2008 crisis -10,561, COVID 2020 -2,087, Rates 2022 -14,171
+   → the U.S. Edition has its own sample (1990-07~) and assets (US stocks, developed
+     ex-US stocks, 10-yr Treasury, T-bills): not the won screen at an exchange rate

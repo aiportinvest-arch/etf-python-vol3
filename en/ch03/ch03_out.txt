@@ -1,0 +1,18 @@
+Setup: 40 years x 252 days, L=3, short rate 3.0%, spread 0.4%, fee 0.9% (Lx), 0.1% (1x)
+Years drawn at each volatility: 10%: 10, 12%: 6, 14%: 5, 18%: 8, 26%: 5, 40%: 6
+40-year annual return: index 1x 7.9%, 3x 1.6%, end value 1x 21.1, 3x 1.9
+
+Holding | Windows | 3x beat 3 times index | Behind 1x | -90% drawdown inside | End value <=0.1 | Windows 1x>2% | of which ratio>1 | Median ratio | Median annual return 1x, 3x
+1 yr | 468 | 15.2% | 48.3% | 0.2% | 0.0% | 305 | 14.4% | 0.75 | 9.7%, 12.7%
+5 yr | 420 | 0.0% | 41.2% | 32.6% | 9.3% | 315 | 0.0% | 0.60 | 10.7%, 16.7%
+10 yr | 360 | 0.0% | 49.7% | 43.9% | 22.8% | 263 | 0.0% | 0.60 | 9.7%, 11.1%
+
+Drag regression: slope 1.013, intercept +0.0017, R-squared 1.000 (years: 40)
+Volatility drawn | Years | Actual drag (log, mean) | Predicted (mean) | Realized volatility (mean)
+10% | 10 | -10.4% | -10.4% | 9.9%
+12% | 6 | -11.5% | -11.5% | 11.6%
+14% | 5 | -13.4% | -13.4% | 14.1%
+18% | 8 | -17.5% | -17.5% | 18.4%
+26% | 5 | -28.4% | -28.3% | 26.4%
+40% | 6 | -55.2% | -54.7% | 39.7%
+Year with the largest drag: year 33, actual -62.3%, predicted -61.1%, realized volatility 42.3%

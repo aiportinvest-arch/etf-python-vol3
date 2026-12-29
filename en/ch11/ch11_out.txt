@@ -1,0 +1,34 @@
+[A] synthetic index: 600 months, window 10, cost 0.1%
+tested 564 months (first 36 warm-up). Hold: 8.2% a year,
+max drawdown -64.3%, longest under water 105 months
+rule | return - hold | max drawdown | under water | mean equity
+| switches a year | cut hit rate | raise hit rate | time to t=2
+sma10 | +0.8pp | -26.9% | 75 mo | 70% | 1.6 | 49% | 51% | 891 yr (monthly gap +0.042pp)
+tsmom12 | -0.1pp | -28.8% | 75 mo | 67% | 1.1 | 35% | 69% | over 1000 yr (monthly gap -0.033pp)
+voltarget | -0.2pp | -49.3% | 97 mo | 89% | 7.8 | 42% | 54% | 193 yr (monthly gap -0.038pp)
+ensemble | +0.2pp | -19.6% | 71 mo | 76% | 8.6 | 43% | 55% | over 1000 yr (monthly gap -0.009pp)
+
+[B] 7 synthetic live records: period | portfolio
+| benchmark (60/20/20) | gap | equity weight
+D1→D2 | +0.03% | +0.63% | -0.60pp | 5.0%
+D2→D3 | +0.04% | +0.76% | -0.72pp | 5.0%
+D3→D4 | -0.21% | -0.25% | +0.04pp | 85.4%
+D4→D5 | -1.04% | -1.22% | +0.18pp | 85.4%
+D5→D6 | +0.91% | +1.21% | -0.30pp | 75.0%
+D6→D7 | +0.79% | +1.05% | -0.26pp | 75.0%
+cumulative: portfolio +0.51%, benchmark +2.18%, gap -1.67pp
+/ setting changes: 6: D1→D2(a1→b2), D2→D3(b2→c3), D3→D4(c3→c4), D4→D5(c4→d4), D5→D6(d4→e5), D6→D7(e5→f6)
+
+[C] synthetic strategy, true excess +0.4% a month (seed 8660),
+promote at 6 months, watch at 3, α=0.05
+months | cumulative excess | lower bound (monthly) | stage
+0 | +0.0% | none | waiting
+2 | +3.2% | -7.31% | waiting
+4 | +6.8% | -2.09% | watch
+6 | +6.4% | -2.00% | watch
+12 | +6.7% | -1.03% | watch
+24 | +23.4% | -0.35% | watch
+60 | +35.5% | -0.31% | watch
+120 | +62.1% | -0.14% | watch
+240 | +130.8% | -0.05% | watch
+first promotion, month: 168

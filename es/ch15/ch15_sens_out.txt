@@ -1,0 +1,56 @@
+[A] Aportación mensual (10 años, bloque 12, 2000 tray.), KRW
+  apor. modelo       10%         50%         90%  aportado   bajo
+  0.0%  M2        138.6M      179.3M      235.0M     100.0M    0.0%
+  0.0%  M5        115.4M      219.3M      421.3M     100.0M    5.8%
+  0.5%  M2        210.3M      260.6M      330.2M     160.0M    0.1%
+  0.5%  M5        182.9M      311.8M      558.3M     160.0M    5.6%
+  1.0%  M2        281.5M      342.2M      427.5M     220.0M    0.1%
+  1.0%  M5        246.4M      403.7M      703.1M     220.0M    5.6%
+  2.0%  M2        422.5M      505.2M      620.3M     340.0M    0.2%
+  2.0%  M5        373.2M      588.7M      988.8M     340.0M    5.4%
+
+[B] Bloque medio (10 años, aporte 1%, 2000 tray.); 1 mes = sorteo independiente
+  bloq. modelo       10%         50%         90%   90%/10%   bajo
+    1 m  M2        288.5M      336.1M      398.2M   1.38x     0.0%
+    1 m  M5        254.7M      394.5M      617.4M   2.42x     4.2%
+    3 m  M2        280.6M      336.7M      410.5M   1.46x     0.0%
+    3 m  M5        245.7M      393.6M      662.6M   2.70x     6.0%
+   12 m  M2        281.5M      342.2M      427.5M   1.52x     0.1%
+   12 m  M5        246.4M      403.7M      703.1M   2.85x     5.6%
+   36 m  M2        277.9M      340.3M      427.6M   1.54x     0.1%
+   36 m  M5        246.9M      392.4M      700.9M   2.84x     5.0%
+
+[C] Trayectorias y semilla (M5, 10 años, aporte 1%): cuánto se mueven
+  tray.  semilla+    10%         50%         90%
+    500    0        264.2M      404.5M      680.6M
+    500    1        239.7M      391.1M      645.8M
+    500    2        251.3M      417.4M      690.2M
+   2000    0        246.4M      403.7M      703.1M
+   2000    1        238.5M      394.9M      695.2M
+   2000    2        240.5M      396.1M      680.2M
+   8000    0        243.2M      399.4M      691.7M
+   8000    1        243.9M      396.5M      692.2M
+   8000    2        241.6M      395.3M      677.3M
+
+[D] Plazo (aporte 1%, bloque 12, 1000 tray.): múltiplo del inicio, celda 3D entre paréntesis
+   5 a M2    1.76x(1.89)    2.03x(2.12)    2.38x(2.36)
+   5 a M5    1.54x(1.81)    2.20x(2.47)    3.29x(3.37)
+  10 a M2    2.83x(3.17)    3.44x(3.68)    4.27x(4.25)
+  10 a M5    2.54x(3.27)    4.07x(4.90)    6.91x(7.54)
+  20 a M2    5.96x(7.27)    7.83x(8.95)   10.53x(10.95)
+  20 a M5    5.32x(8.92)   10.74x(15.89)   23.48x(29.62)
+
+[E] Si solo la muestra en wones fijara el rango
+    (en reason(), 'la más profunda' se cambia por el valor en wones)
+  caída −10%  solo won: rango 1~1
+      (Modelo publicado más cercano a sus respuestas: Modelo 1)
+  caída −20%  solo won: rango 3~4
+      (Rango más cercano a sus respuestas: Modelos 3–4)
+  caída −35%  solo won: rango 4~5
+      (Rango más cercano a sus respuestas: Modelos 4–5)
+  caída −50%  solo won: rango 4~5
+      (Rango más cercano a sus respuestas: Modelos 4–5)
+  caída −10%  la más profunda: rango 1~1
+  caída −20%  la más profunda: rango 1~2
+  caída −35%  la más profunda: rango 2~3
+  caída −50%  la más profunda: rango 3~4

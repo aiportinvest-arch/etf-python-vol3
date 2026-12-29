@@ -1,0 +1,37 @@
+[1] Data length T (fixed weights, 300 draws, block 12)
+T | mean 95% width | separable γ | first place by γ
+300 mo (25 yr) | 2.25pp | 0/8 | 0.5:M5 1:M5 2:M5 2.35:M4 3:M4 5:M3 8:M2 10:M2
+600 mo (50 yr) | 1.94pp | 1/8 | 0.5:M5 1:M5 2:M5 2.35:M5 3:M5 5:M4 8:M3 10:M3
+1200 mo (100 yr) | 1.39pp | 2/8 | 0.5:M5 1:M5 2:M5 2.35:M5 3:M5 5:M4 8:M3 10:M3
+
+Verdicts by γ at T=1200
+γ=0.5 | M5 vs M4 | +1.43pp | +0.62 ~ +2.30pp | yes
+γ=1 | M5 vs M4 | +1.21pp | +0.39 ~ +2.08pp | yes
+γ=2 | M5 vs M4 | +0.76pp | -0.06 ~ +1.64pp | no
+γ=2.35 | M5 vs M4 | +0.60pp | -0.22 ~ +1.49pp | no
+γ=3 | M5 vs M4 | +0.31pp | -0.51 ~ +1.20pp | no
+γ=5 | M4 vs M3 | +0.16pp | -0.39 ~ +0.74pp | no
+γ=8 | M3 vs M2 | +0.25pp | -0.12 ~ +0.65pp | no
+γ=10 | M3 vs M2 | +0.07pp | -0.29 ~ +0.46pp | no
+
+[2] Block length (T=300, 500 draws)
+block | mean 95% width | separable γ
+1 mo | 2.76pp | 0/8
+3 mo | 2.68pp | 0/8
+6 mo | 2.57pp | 0/8
+12 mo | 2.30pp | 0/8
+24 mo | 2.37pp | 0/8
+
+[3] Number of draws (T=300, block 12): 95% interval at γ=2
+200 draws | M5 vs M4 | -1.34 ~ +1.41pp
+500 draws | M5 vs M4 | -1.37 ~ +1.63pp
+2000 draws | M5 vs M4 | -1.37 ~ +1.77pp
+
+[4] Range by tolerable drawdown (synthetic sample, T=300)
+max drawdown by model: M1 -4.3%, M2 -7.7%, M3 -11.1%, M4 -14.8%, M5 -24.2%
+tolerable -5% → M1
+tolerable -10% → M1~M2
+tolerable -15% → M3~M4
+tolerable -20% → M3~M4
+tolerable -25% → M4~M5
+tolerable -35% → M4~M5

@@ -1,0 +1,35 @@
+344 meses sintéticos (1998-01 a 2026-08), semilla 6, primer carry 2.7%,
+fricción 0.20%, comisión 0.10%
+En USD: acciones 12.5%/año, bonos 2.9%/año,
+cambio acumulado KRW/USD -0.0%
+
+[Tabla 1] Desempeño y equivalente cierto
+Activo Tipo      Rend.     Vol  Caída  Bajo agua  CE(g=3)  CE(g=5)
+Acc.   sin cob.  12.4%  11.3%  -17.3%        21    11.0%     9.7%
+Acc.   con cob.  13.6%  15.4%  -27.0%        33    10.9%     8.4%
+Bonos  sin cob.   2.8%  13.1%  -38.6%       111     1.1%    -0.6%
+Bonos  con cob.   3.9%   7.2%  -14.6%        47     3.3%     2.8%
+
+[Tabla 2] Cuánto se mueven con el tipo de cambio
+  Correlación cambiaria: acciones -0.68, bonos +0.03
+  31 meses con acciones abajo de 5% o más:
+    cambio medio del tipo +5.3%, acciones (USD) -7.1%
+  Peores 12 meses de acciones (2017-03 a 2018-02):
+    USD -26.6%, sin cob. -8.1%, con cob. -26.1%
+
+[Tabla 3] Ventanas de 60 meses, con menos sin cobertura (anual)
+  Acciones: 285 ventanas, p10 -5.6 pp, mediana +1.0 pp,
+    p90 +8.2 pp, mejor con cobertura 56%
+  Bonos: 285 ventanas, p10 -5.6 pp, mediana +0.9 pp,
+    p90 +7.0 pp, mejor con cobertura 56%
+
+[Tabla 4] Carry por tramo y acciones (con - sin cobertura), anual
+  1998-01 a 2007-12  carry +2.7 pp  C-S -1.8 pp  tipo +50.8%
+  2008-01 a 2019-12  carry +1.0 pp  C-S +3.9 pp  tipo -26.3%
+  2020-01 a 2022-12  carry +0.5 pp  C-S -3.6 pp  tipo +10.6%
+  2023-01 a 2026-08  carry -1.5 pp  C-S +4.2 pp  tipo -18.6%
+
+[Tabla 5] Costo extra implícito en la validación del libro original
+  Acumulado de 45 meses: real -13.8%, modelo -10.8%
+  -> el real se rezaga -0.91 pp al año
+  Sumado a la fricción del modelo 0.20%: 1.11% al año

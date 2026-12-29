@@ -1,0 +1,42 @@
+[A] Change AMP, the time swing of the VIX inflation (seed 2)
+AMP | VIX/true (fit) | VIX/true (test) | k* | Gap, fit | Gap, test | Verdict
+0.00 | 1.253 | 1.251 | 0.80 | +0.05% | +0.03% | pass
+0.05 | 1.288 | 1.234 | 0.80 | +0.63% | -0.32% | pass
+0.10 | 1.324 | 1.217 | 0.75 | -0.10% | -2.04% | fail
+0.20 | 1.395 | 1.183 | 0.70 | -0.39% | -3.95% | fail
+
+[B] Nine mixes of strike and cover (k*=0.75, fee 0.35%, option cost 2%, all paid out)
+Strike | Cover | Total return | Payout rate | Principal after payout | Up capture | Down capture
+0% OTM | 100% | 3.1% | 23.0% | -18.3% | 46% | 48%
+0% OTM | 50% | 5.1% | 12.4% | -7.2% | 73% | 74%
+0% OTM | 30% | 5.8% | 8.2% | -2.5% | 83% | 85%
+2% OTM | 100% | 4.4% | 13.6% | -8.9% | 67% | 71%
+2% OTM | 50% | 5.7% | 7.7% | -2.1% | 83% | 86%
+2% OTM | 30% | 6.2% | 5.3% | +0.7% | 90% | 92%
+5% OTM | 100% | 5.6% | 6.2% | -0.8% | 85% | 89%
+5% OTM | 50% | 6.2% | 4.0% | +2.1% | 92% | 95%
+5% OTM | 30% | 6.5% | 3.1% | +3.2% | 95% | 97%
+(index total return over the same span 7.1%)
+
+[C] Share lost when selling the option (ATM, 100% cover)
+Option cost | Covered call total return | Gap to index
+0% | 3.5% | -3.6%
+2% | 3.1% | -4.0%
+5% | 2.4% | -4.7%
+10% | 1.3% | -5.8%
+
+[D] Monthly payout cap (ATM, 100% cover): real principal of retiree A after 20 years, median
+Cap (monthly) | Payout rate | Principal after payout | A median | B median
+0.6% | 7.2% | -4.1% | 0.26 | 0.84
+0.8% | 9.6% | -6.4% | 0.16 | 0.63
+1.0% | 12.0% | -8.6% | 0.10 | 0.49
+1.2% | 14.3% | -10.6% | 0.06 | 0.39
+none | 23.0% | -18.3% | 0.01 | 0.24
+
+[E] Same setting (AMP 0.10), only the seed changes
+Seed | k* | Gap, fit | Gap, test | Verdict
+2 | 0.75 | -0.10% | -2.04% | fail
+3 | 0.75 | -0.24% | -2.16% | fail
+4 | 0.75 | -0.18% | -1.96% | fail
+5 | 0.75 | -0.16% | -1.82% | fail
+6 | 0.75 | -0.15% | -2.28% | fail

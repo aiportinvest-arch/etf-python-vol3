@@ -1,0 +1,33 @@
+Datos: meses 440, ajuste: primeros 143 meses, vaivén de la inflación AMP=0.1, umbral ±1.5%
+Datos sintéticos: volatilidad real media 16.3%, VIX sintético medio 20.4%, VIX/real medio, ajuste 1.324, prueba 1.217
+Primer diseño (k=1.00), 2% OTM sintético - real = +5.71%/año (todo el tramo)
+
+k | Brecha, ajuste | Brecha, prueba | Veredicto
+0.50 | -6.18% | -8.38% | falla
+0.55 | -5.05% | -7.20% | falla
+0.60 | -3.87% | -5.97% | falla
+0.65 | -2.65% | -4.70% | falla
+0.70 | -1.40% | -3.39% | falla
+0.75 | -0.10% | -2.04% | falla
+0.80 | +1.22% | -0.66% | pasa
+0.85 | +2.58% | +0.76% | pasa
+0.90 | +3.97% | +2.20% | falla
+0.95 | +5.38% | +3.67% | falla
+1.00 | +6.82% | +5.17% | falla
+k* elegido en el ajuste = 0.75
+k* probado en el dinero (ATM), todo el tramo: brecha -1.51% -> falla
+
+Concepto | Valor (k*, ATM, cobertura 100%, comisión 0.35%, costo de opción 2%)
+Rendimiento total del índice (anual) | 7.1%
+Rendimiento total call cubierta (anual) | 3.1%
+Tasa de reparto (todo repartido, anual) | 23.0%
+Tasa de reparto (tope 1%/mes, anual) | 12.0%
+Cambio del capital tras repartir (con tope, anual) | -8.6%
+Captura al alza | 46%
+Captura a la baja | 48%
+
+20 años de jubilación (17 inicios cada 12 meses, real con inflación de 2.5%, suma inicial 1)
+A gasta los repartos: capital real restante, mediana 0.10, mín. 0.08
+B vende índice por el mismo dinero: mediana 0.49, mín. 0.18
+C saca 4% de la suma inicial del índice: mediana 1.12, mín. 0.62
+Proporción de ventanas en que a B le queda más que a A = 100%
