@@ -49,7 +49,7 @@ def make_data(seed=6, fx_beta=0.35, crisis_fx=0.03):
     return eq, bd, fx
 
 
-# ---- 2. 두 계열 만들기(원래 build 의 184-186줄) ------------------------
+# ---- 2. 두 계열 만들기(원래 build 의 42-43줄) ------------------------
 def build(eq, bd, fx, carry, friction=FRICTION, fee=FEE, hedge_ratio=1.0):
     """환노출 uh = (1+r)(1+fx)-1-보수, 환헤지 h = r + 금리차/12 - 마찰/12 - 보수.
     hedge_ratio 가 1보다 작으면 두 계열을 그 비율로 섞는다(부분 헤지)."""

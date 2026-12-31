@@ -47,4 +47,4 @@ M5 | 1.34x | 1.79x | 3.29x | 6.02x | 10.80x
 
 caída tolerable -35%: rango con las caídas sintéticas =  M4~M5
 caída tolerable -35%: rango con valores del sitio y del libro original
-(M3 −25.4%, M4 −35.8%, M5 igual que M4) =  M2~M3
+(M3 −25.4%, M4 −35.8%, M5 −51.0%) =  M2~M3

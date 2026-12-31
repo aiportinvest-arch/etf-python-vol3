@@ -333,10 +333,10 @@ def main():
         "M2": -0.111,
         "M3": -0.254,
         "M4": -0.358,
-        "M5": -0.358,
+        "M5": -0.510,
     }
     print(
-        f"tolerable drawdown {tol:.0%}: range from site and main-book values\n(M3 −25.4%, M4 −35.8%, M5 set equal to M4) =  "
+        f"tolerable drawdown {tol:.0%}: range from site and main-book values\n(M3 −25.4%, M4 −35.8%, M5 −51.0%) =  "
         f"{'~'.join(pick_range(tol, shown))}"
     )
 

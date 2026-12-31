@@ -47,4 +47,4 @@ M5 | 1.34x | 1.79x | 3.29x | 6.02x | 10.80x
 
 tolerable drawdown -35%: range from synthetic drawdowns =  M4~M5
 tolerable drawdown -35%: range from site and main-book values
-(M3 −25.4%, M4 −35.8%, M5 set equal to M4) =  M2~M3
+(M3 −25.4%, M4 −35.8%, M5 −51.0%) =  M2~M3

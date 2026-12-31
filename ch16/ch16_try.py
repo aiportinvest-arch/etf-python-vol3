@@ -14,7 +14,7 @@ import random
 import sys
 
 sys.stdout.reconfigure(encoding="utf-8")
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path[:0] = [os.path.dirname(os.path.abspath(__file__)), os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ch15")]
 import ch15_try as c  # noqa: E402  (15장의 가상 자료·부트스트랩·won·pct)
 
 START = int(sys.argv[1]) if len(sys.argv) > 1 else 10

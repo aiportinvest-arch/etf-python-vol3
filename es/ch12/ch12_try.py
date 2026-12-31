@@ -337,10 +337,10 @@ def main():
         "M2": -0.111,
         "M3": -0.254,
         "M4": -0.358,
-        "M5": -0.358,
+        "M5": -0.510,
     }
     print(
-        f"caída tolerable {tol:.0%}: rango con valores del sitio y del libro original\n(M3 −25.4%, M4 −35.8%, M5 igual que M4) =  "
+        f"caída tolerable {tol:.0%}: rango con valores del sitio y del libro original\n(M3 −25.4%, M4 −35.8%, M5 −51.0%) =  "
         f"{'~'.join(pick_range(tol, shown))}"
     )
 

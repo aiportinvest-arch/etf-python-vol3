@@ -62,7 +62,7 @@ def make_data(seed=6, fx_beta=0.35, crisis_fx=0.03):
     return eq, bd, fx
 
 
-# ---- 2. Las dos series (líneas 184-186 del build original) ----------
+# ---- 2. Las dos series (líneas 42-43 del build original) ----------
 def build(
     eq, bd, fx, carry, friction=FRICTION, fee=FEE, hedge_ratio=1.0
 ):
