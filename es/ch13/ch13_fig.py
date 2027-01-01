@@ -118,7 +118,7 @@ for ax, k, col in zip(axs, ("M1", "M3", "M5"), (GREEN, GRAY, RED)):
     ax.axvline(wst, color="black", lw=1.0)
     ax.set_title(k, fontsize=11)
     ax.set_xlabel("Rend. a 12 meses (%)", fontsize=9.5)
-    ax.text(0.03, 0.95, f"peor {wst:.1f}\n10% bajo {p10:.1f}", transform=ax.transAxes, va="top", fontsize=8)
+    ax.text(0.03, 0.95, f"peor {wst:.1f}\n10% bajo {p10:.1f}", transform=ax.transAxes, va="top", fontsize=8, zorder=6, bbox=dict(fc="white", ec="none", alpha=0.92, pad=1.5))
 axs[0].set_ylabel("Ventanas")
 fig.suptitle("297 ventanas de 12 meses superpuestas (sintético)", fontsize=13, fontweight="bold")
 save(fig, 5)

@@ -127,7 +127,7 @@ for e, col in ((0.0, GRAY), (0.004, OCHRE), (0.01, BLUE), (0.02, GREEN)):
 ax.set_title("참 초과수익별로 승격까지 걸린 달 (200개 가상 전략)")
 ax.set_xlabel("셈한 개월")
 ax.set_ylabel("승격한 비율 (%)")
-ax.legend(frameon=False, title="참 초과수익")
+ax.legend(frameon=False, title="참 초과수익", ncol=4, loc="upper center", bbox_to_anchor=(0.5, -0.24))
 ax.grid(alpha=0.3)
 save(fig, 5)
 print("bottom month", bot, "off months in window", len(off), "fp", fp)

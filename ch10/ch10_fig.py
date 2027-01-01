@@ -35,7 +35,7 @@ runs = {k: c.simulate(H, k) for k in ("core", "conviction", "evidence")}
 fig, ax = plt.subplots(figsize=(6.4, 3.8))
 for k, col, lab in (("core", GRAY, "코어만"), ("conviction", RED, "확신 배분"), ("evidence", BLUE, "증거 배분")):
     v = np.cumprod(1 + np.array(runs[k][0]))
-    ax.plot(np.arange(1, len(v) + 1) / 12, v, color=col, lw=1.6, label=lab)
+    ax.plot(np.arange(1, len(v) + 1) / 12, v, color=col, lw=1.6, label=lab, ls=(0, (3, 2)) if k == "core" else "-", zorder=3 if k == "core" else 2)
 ax.set_yscale("log")
 ax.set_title("1달러의 가치 (가상 자료, 씨앗 10)")
 ax.set_xlabel("평가 시작 뒤 햇수")

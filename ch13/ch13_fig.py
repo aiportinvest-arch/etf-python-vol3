@@ -116,7 +116,7 @@ for ax, k, col in zip(axs, ("M1", "M3", "M5"), (GREEN, GRAY, RED)):
     ax.axvline(wst, color="black", lw=1.0)
     ax.set_title(k, fontsize=11)
     ax.set_xlabel("12개월 수익 (%)", fontsize=9.5)
-    ax.text(0.03, 0.95, f"최악 {wst:.1f}\n하위10% {p10:.1f}", transform=ax.transAxes, va="top", fontsize=8.5)
+    ax.text(0.03, 0.95, f"최악 {wst:.1f}\n하위10% {p10:.1f}", transform=ax.transAxes, va="top", fontsize=8.5, zorder=6, bbox=dict(fc="white", ec="none", alpha=0.92, pad=1.5))
 axs[0].set_ylabel("창 수")
 fig.suptitle("겹치는 12개월 창 297개의 분포 (가상 자료)", fontsize=13.5, fontweight="bold")
 save(fig, 5)

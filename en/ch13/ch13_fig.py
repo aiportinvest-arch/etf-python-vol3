@@ -116,7 +116,7 @@ for ax, k, col in zip(axs, ("M1", "M3", "M5"), (GREEN, GRAY, RED)):
     ax.axvline(wst, color="black", lw=1.0)
     ax.set_title(k, fontsize=11)
     ax.set_xlabel("12-mo return (%)", fontsize=9.5)
-    ax.text(0.03, 0.95, f"worst {wst:.1f}\nbottom 10% {p10:.1f}", transform=ax.transAxes, va="top", fontsize=8)
+    ax.text(0.03, 0.95, f"worst {wst:.1f}\nbottom 10% {p10:.1f}", transform=ax.transAxes, va="top", fontsize=8, zorder=6, bbox=dict(fc="white", ec="none", alpha=0.92, pad=1.5))
 axs[0].set_ylabel("Windows")
 fig.suptitle("297 overlapping 12-month windows (synthetic data)", fontsize=13, fontweight="bold")
 save(fig, 5)

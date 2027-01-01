@@ -333,8 +333,8 @@ def main():
         f"caída tolerable {tol:.0%}: rango con las caídas sintéticas =  {'~'.join(pick_range(tol, mine))}"
     )
     shown = {
-        "M1": -0.094,
-        "M2": -0.111,
+        "M1": -0.141,
+        "M2": -0.175,
         "M3": -0.254,
         "M4": -0.358,
         "M5": -0.510,

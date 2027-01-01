@@ -57,7 +57,7 @@ for k, col, lab in (
         v,
         color=col,
         lw=1.6,
-        label=lab,
+        label=lab, ls=(0, (3, 2)) if k == "core" else "-", zorder=3 if k == "core" else 2,
     )
 ax.set_yscale("log")
 ax.set_title("Valor de $1 (datos sintéticos, semilla 10)")
